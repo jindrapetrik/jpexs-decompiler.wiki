@@ -17,10 +17,10 @@ git checkout dev
 
 ## How to build
 ### GIT recommended
-It is recommended to have GIT commandline executables installed. Building script uses GIT to include revision number in to the binary. (For Windows, you must enable Git in windows commandline during installation.)
+It is recommended to have [GIT] commandline executables installed. Building script uses GIT to include revision number in to the binary. (For Windows, you must enable Git in windows commandline during installation.)
 ### Netbeans project
 
-Source code contains Netbeans Project so you can open it in Netbeans IDE. Then you can use standard actions like Run, Build,Debug, Clean and Build in the IDE. Other specific tasks can be executed via menu on build.xml (see Ant part)
+Source code contains Netbeans Project so you can open it in [Netbeans IDE]. Then you can use standard actions like Run, Build,Debug, Clean and Build in the IDE. Other specific tasks can be executed via menu on build.xml (see Ant part)
 
 ### Ant
 If you do not have Netbeans, you can build source code also with Apache Ant.
@@ -35,8 +35,8 @@ To only build, execute build task:
 ant build
 ```
 For creating EXE, Installer and ZIP version, there exist Ant tasks "exe","installer","release". These tasks require additional software installed:
-* launch4j(3.5 or newer) - creates windows executable
-* NSIS (Nullsoft Scriptable Install System) (3.0b3 or newer) - creates installer
+* [launch4j] (3.5 or newer) - creates windows executable
+* [NSIS] (Nullsoft Scriptable Install System) (3.0b3 or newer) - creates installer
 
 You must configure installation path of these tools in tools.properties file, which could look like this for windows:
 ```
@@ -99,6 +99,11 @@ And links also these libraries:
 * [jPacker] (Canvas scripts compression) - MIT License
 * [gnujpdf] (PDF export) - LGPL License
 
+[GIT]: http://git-scm.com/downloads
+[Netbeans IDE]: http://www.netbeans.org/
+[Apache Ant]: http://ant.apache.org/
+[launch4j]: http://launch4j.sourceforge.net/
+[NSIS]: http://nsis.sourceforge.net/
 [JSyntaxPane]: https://code.google.com/p/jsyntaxpane/
 [Muffin]: http://muffin.doit.org/
 [Java Native Access - JNA]: https://github.com/twall/jna
