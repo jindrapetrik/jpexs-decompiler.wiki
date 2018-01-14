@@ -237,5 +237,5 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Removing tags via right click context menu in tag tree
 * Move or copy tag to another SWF
 * Enable debugging on SWF file - inject line/file information (commandline)
-* Commandline arguments support
+* [Commandline arguments](Commandline-arguments) support
 
