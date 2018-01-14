@@ -10,3 +10,4 @@
   * [Branches](Source-code#branches)
   * [How to build](Source-code#how-to-build)
   * [Licenses](Source-code#licenses)
+* [Credits](Credits)
