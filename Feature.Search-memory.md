@@ -1,6 +1,6 @@
 With search memory tool you can open other processes and search its memory for SWF files. 
 
-<img src="https://www.free-decompiler.com/flash/images/features/searchmemory.png" alt="Search memory window" />
+<img src="images/features/searchmemory.png" alt="Search memory window" />
 
 ## Usage
 1. Select "Search SWFs in memory" from tools panel on the top ribbon menu. New dialog should appear similar to image above.

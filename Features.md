@@ -1,6 +1,6 @@
 # List of features
 ## User interface
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/tagtree.png" alt="Tag tree display"/>
+<img align="right" src="images/features/tagtree.png" alt="Tag tree display"/>
 
 * Ribbon panel with tabs and application icon
 * Various graphical skins available
@@ -17,7 +17,7 @@
 * Multilanguage support: English, Czech, Chinese, Dutch, French, German, Hungarian, Italian, Polish, Portugese-Portugal, Portugese-Brasil, Russian, Spanish, Swedish, Ukrainian
 
 ## Opening files
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/open.png" alt="Open/Save tab screenshot"/>
+<img align="right" src="images/features/open.png" alt="Open/Save tab screenshot"/>
 
 * Support for SWF files uncompressed and both Zlib and LZMA compressed
 * Both AS1/2 and AS3 files supported
@@ -34,7 +34,7 @@
 * Open other SWF files loaded during playback - can bypass many loaders
 
 ## Displaying SWF objects
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/display.png" alt="SWF Display screenshot (MorphShape)" width="250" />
+<img align="right" src="images/features/display.png" alt="SWF Display screenshot (MorphShape)" width="250" />
 
 * SWF header
 * **Shapes** (DefineShape1-4 tags)
@@ -62,7 +62,7 @@
 * Basic tag info panel
 
 ## Exporting SWF objects
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/export.png" alt="Export dialog" width="250" />
+<img align="right" src="images/features/export.png" alt="Export dialog" width="250" />
 
 * Whole SWF
   * FLA, XFL, and internal XML format
@@ -96,7 +96,7 @@
 * Option to select export Zoom level
 
 ## Exporting to FLA format
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/exportfla.png" alt="Export menu"/>
+<img align="right" src="images/features/exportfla.png" alt="Export menu"/>
 
 Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed XFL)
 * **Shapes** (DefineShape1-4 tags)
@@ -116,7 +116,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Background color (SetBackgroundColor tag)
 
 ## ActionScript Debugger
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/debugger.png" alt="Debugger" width="250"/>
+<img align="right" src="images/features/debugger.png" alt="Debugger" width="250"/>
 
 * Add breakpoints
 * Step into, step over
@@ -134,7 +134,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Uses flash debug projector
 
 ## Editing SWF objects
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/edit.png" alt="Editing text"/>
+<img align="right" src="images/features/edit.png" alt="Editing text"/>
 
 * Import whole SWF
   * import from internal XML format
@@ -164,7 +164,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * Changing compression type
 
 ## Editing ActionScript
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/editas.png" alt="Editing ActionScript" width="400" />
+<img align="right" src="images/features/editas.png" alt="Editing ActionScript" width="400" />
 
 * Displaying ActionScript code on the left, p-code on the right
 * Clicking AS item hilights position in p-code and vice-versa
@@ -183,7 +183,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Special instructions to handle unstructured code (§§pop(), §§push(x))
 
 ## Tools
-<img align="right" src="https://www.free-decompiler.com/flash/images/features/proxy.png" alt="Builtin proxy" width="400" />
+<img align="right" src="images/features/proxy.png" alt="Builtin proxy" width="400" />
 
 * Search text in ActionScript source or text tags (can use regular expression)
 * Search by all P-code files (AS1/2 only)
@@ -229,7 +229,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Change language
 * Advanced configuration for experts
 
-<img src="https://www.free-decompiler.com/flash/images/features/settings.png" alt="Settings panel"/>
+<img src="images/features/settings.png" alt="Settings panel"/>
 
 ## Other
 

@@ -1,6 +1,6 @@
 FFDec comes with built-in proxy server. With the proxy, you can catch SWF files while surfing the web in your webbrowser. These SWF files can then be edited inplace and served again via the proxy. 
 
-<img src="https://www.free-decompiler.com/flash/images/features/proxy.png" alt="Proxy Window" />
+<img src="images/features/proxy.png" alt="Proxy Window" />
 
 ## Usage
 
