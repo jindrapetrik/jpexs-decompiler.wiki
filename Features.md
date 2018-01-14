@@ -188,7 +188,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Search text in ActionScript source or text tags (can use regular expression)
 * Search by all P-code files (AS1/2 only)
 * Go to Document class (AS3)
-* Proxy
+* [Proxy](Proxy-Tool)
   * Configure your browser to use our proxy
   * Proxy sniffs http communication and searches for SWF files
   * Found SWF files can be edited in place and then served via proxy again
