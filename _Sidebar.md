@@ -4,6 +4,7 @@
 * [How to install](Installation)
 * [Features](Features)
   * [Supported languages](Supported-languages)
+  * [Obfuscators](Obfuscators)
   * [Proxy Tool](Feature.Proxy)
   * [Search memory Tool](Feature.Search-memory)
   * [Commandline arguments](Commandline-arguments)
