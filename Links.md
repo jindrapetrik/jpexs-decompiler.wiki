@@ -18,6 +18,9 @@
 ## SWF Documentation
 * SWF File Format Specification (version 19): [swf-file-format-spec.pdf](https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf)
 * ActionScript Virtual Machine 2 (AVM2) Overview: [avm2overview.pdf](https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf)
+* **List of all AVM2 instructions**: [as3_pcode_instructions.en.html](https://jindrapetrik.github.io/as3_pcode_instructions.en.html) (JPEXS)  
+This can be generated from decompiler itself by running with commandline arguments:  
+` ffdec.jar -doc -type as3.pcode.instructions -out as3_pcode_instructions.en.html -locale en`
 * SWF Tags - [http://www.m2osw.com/swf_tags](http://www.m2osw.com/swf_tags) - List of all SWF tags even undocumented
 * Summary of the AVM2 instructions: [link](http://web.archive.org/web/20150919064606/http://www.anotherbigidea.com/javaswf/avm2/AVM2Instructions.html) (retrieved on 2015-09-19)
 
