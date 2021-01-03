@@ -98,7 +98,7 @@ Loader: No
 Contents obfuscated: Yes  
 FFDec can handle obfuscation: Yes (single problem in for..in)  
 
-**AS3**:
+**AS3**:  
 Loader: No  
 Contents obfuscated: Yes  
 FFDec can handle obfuscation: Yes  
