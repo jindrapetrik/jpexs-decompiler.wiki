@@ -19,7 +19,7 @@ No, we no longer work on the decompiler. But decompiler is opensource, you can i
 No, sorry, we no longer fix any bugs. Ask somebody else.
 
 ## Is there a documentation for FFDec library?
-No, there isn't one.
+Actually, there is some info on [Library](Library) page.
 
 ## What's that thing with § character in scripts?
 A) Variable identifiers which have invalid characters in their name are displayed in the form `§name§` (for example `§s-r/rg§` ).
