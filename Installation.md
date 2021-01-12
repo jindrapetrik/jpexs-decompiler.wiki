@@ -20,7 +20,7 @@
 - in Finder, right click downloaded file and select `Open`. Message that FFDec comes from unidentified developer will appear. Click `Open` button in that dialog. (Look on [tutorial on iMore website](http://www.imore.com/how-open-apps-unidentified-developer-os-x-mountain-lion))
 - optional: **Mac OS X Installer (pkg)** is also available for download.
 
-## others with Java SE 8
+## others with Java SE 8 or later
 - download ZIP version
 - unpack it to directory of your needs.
 - to run application, run `java -jar ffdec.jar` in the app directory.
