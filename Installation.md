@@ -5,17 +5,17 @@
 
 ## Linux debian based
 - download and install **DEB package**
-- it depends on Java 8 from Oracle or OpenJDK
+- it depends on Java 8 or later from Oracle or OpenJDK
 - to run application, start `ffdec.sh`
 
 ## other Linux
-- ensure you have Java 8 installed (Both OpenJDK8 and Oracle should work)
+- ensure you have Java 8 or later installed (Both OpenJDK and Oracle should work)
 - download **ZIP version**
 - unpack it to directory of your needs
 - to run application, start `ffdec.sh`
 
 ## Mac OS X
-- ensure you have Oracle JDK8 installed
+- ensure you have Oracle JDK8 or later installed
 - download **Mac OS X Application (zipped)**
 - in Finder, right click downloaded file and select `Open`. Message that FFDec comes from unidentified developer will appear. Click `Open` button in that dialog. (Look on [tutorial on iMore website](http://www.imore.com/how-open-apps-unidentified-developer-os-x-mountain-lion))
 - optional: **Mac OS X Installer (pkg)** is also available for download.
