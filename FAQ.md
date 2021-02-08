@@ -13,10 +13,10 @@ No, this feature is not implemented, sorry. Editing is limited to existing scrip
 Direct editation of AS is experimental and in most cases not even working - it might damage your SWF file. We won't fix that, sorry.
 
 ## Can you implement new feature for me?
-No, we no longer work on the decompiler. But decompiler is opensource, you can implement feature yourself.
+No, we no longer create new things on the decompiler. But decompiler is opensource, you can implement feature yourself.
 
-## But there are bugs, you will surely fix that
-No, sorry, we no longer fix any bugs. Ask somebody else.
+## Will you fix bugs?
+Probably, some of them. Use issue tracker to report them.
 
 ## Is there a documentation for FFDec library?
 Actually, there is some info on [Library](Library) page.
