@@ -40,7 +40,8 @@ B) Also, there exist few special instructions/functions with prefix §§:
 - `§§enum_assign()` - used by enumeration in AS1/2  (**not compilable**)
 - `§§findproperty(name)` - findproperty call in AS3 (**not compilable**)
 - `object.§§slot[index]` - unresolved slot index on object in AS3 (**not compilable**)
-
+- `§§newclass(name,baseType)` - newclass AS3 instruction (**not compilable**)
+- `§§method(index)` - newfunction AS3 instruction which was detected as recursive (**not compilable**)
 
 
 These functions usually pop out when you try to decompile some obfuscated / unstructured code.
