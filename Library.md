@@ -24,7 +24,7 @@ public class Test {
        try ( FileInputStream fis = new FileInputStream("data/as3.swf")) { //open up a file
 
             //Pass the InputStream to SWF constructor.
-            //Note: There are many variants of the constructor - Do not use single parameter version - is does not process whole SWF.
+            //Note: There are many variants of the constructor - Do not use single parameter version - it does not process whole SWF.
             SWF swf = new SWF(fis, true); 
 
             //Get some SWF parameters
