@@ -37,21 +37,21 @@
 <img align="right" src="images/features/display.png" alt="SWF Display screenshot (MorphShape)" width="250" />
 
 * SWF header
-* **Shapes** (DefineShape1-4 tags)
-* **MorphShapes** (DefineMorphShape1-2 tags)
-* **Sprites** (DefineSprite tag)
-* **Buttons** (DefineButton1-2 tags)
-* **Texts** (DefineText1-2, DefineEditText tags, No TLF support)
-* **Images** (DefineBits,JPEGTables,DefineBitsJPEG2-4,DefineBitsLossless1-2 tags)
-* **Fonts** (DefineFont1-3,DefineCompactedFont,DefineFontInfo1-2,DefineFontName tags)
+* **Shapes** (`DefineShape1-4` tags)
+* **MorphShapes** (`DefineMorphShape1-2` tags)
+* **Sprites** (`DefineSprite` tag)
+* **Buttons** (`DefineButton1-2` tags)
+* **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
+* **Images** (`DefineBits`,`JPEGTables`,`DefineBitsJPEG2-4`,`DefineBitsLossless1-2` tags)
+* **Fonts** (`DefineFont1-3`,`DefineCompactedFont`,`DefineFontInfo1-2`,`DefineFontName` tags)
   * Name, Characters preview, ascent, descent, leading, bold/italic flags
-* **Video** (DefineVideoStream,VideoFrame tags)
-* **Sound** (DefineSound,SoundStreamHead1-2,SoundStreamBlock tags)
+* **Video** (`DefineVideoStream`,`VideoFrame` tags)
+* **Sound** (`DefineSound`,`SoundStreamHead1-2`,`SoundStreamBlock` tags)
   * Show basic codec info
-* **BinaryData** (DefineBinaryData tag)
-* **Scripts** (DoABC, DoABCDefine, DoInitAction, DoAction,DefineButton tags, BUTTONCONDACTION, CLIPACTIONRECORD)
+* **BinaryData** (`DefineBinaryData` tag)
+* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript source, P-code, Hex, Constant pool, Control Flow Graph, Display file offset (AS2)
-* **Frames** (ShowFrame, PlaceObject1-4 tags, RemoveObject1-2)
+* **Frames** (`ShowFrame`, `PlaceObject1-4` tags, `RemoveObject1-2`)
 * Whole SWF preview
 * Hexadecimal dump view of all tags / SWF nodes
   * color hilighting
@@ -66,31 +66,30 @@
 
 * Whole SWF
   * FLA, XFL, and internal XML format
-* **Shapes** (DefineShape1-4 tags)
-  * SVG (limited), PNG, HTML 5 Canvas, BMP
-* **MorphShapes** (DefineMorphShape1-2 tags)
-  * SVG (limited), HTML 5 Canvas
-* **Sprites** (DefineSprite tag)
-  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF (as images)
-* **Buttons** (DefinButton1-2 tags)
-  * PNG, BMP or SVG format
-* **Texts** (DefineText1-2, DefineEditText tags, No TLF support)
+* **Shapes** (`DefineShape1-4` tags)
+  * SVG (limited), PNG, HTML 5 Canvas, BMP, SWF
+* **MorphShapes** (`DefineMorphShape1-2` tags)
+  * SVG (limited), HTML 5 Canvas, SWF
+* **Sprites** (`DefineSprite` tag)
+  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF, SWF
+* **Buttons** (`DefinButton1-2` tags)
+  * PNG, BMP, SVG, SWF
+* **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
   * Plain text, FFDec formatted text, SVG
-* **Images** (DefineBits,JPEGTables,DefineBitsJPEG2-4,DefineBitsLossless1-2 tags)
-  * JPEG, PNG, BMP formats
-* **Fonts** (DefineFont1-3,DefineCompactedFont tags)
+* **Images** (`DefineBits`, `JPEGTables`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2` tags)
+  * JPEG, PNG, BMP
+* **Fonts** (`DefineFont1-3`, `DefineCompactedFont` tags)
   * TrueType (TTF), Web font (WOFF)
-* **Video** (DefineVideoStream,VideoFrame tags)
+* **Video** (`DefineVideoStream`, `VideoFrame` tags)
   * FLV format without audio
-* **Sound** (DefineSound,SoundStreamHead1-2,SoundStreamBlock tags)
-  * MP3/WAV/FLV format
-* **BinaryData** (DefineBinaryData tag)
-* **Scripts** (DoABC, DoABCDefine, DoInitAction, DoAction, DefineButton tags, BUTTONCONDACTION, CLIPACTIONRECORD)
-  * ActionScript, P-code, P-code with hex, hex
-  * List of constants
+* **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
+  * MP3, WAV, FLV
+* **BinaryData** (`DefineBinaryData` tag)
+* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
+  * ActionScript, P-code, P-code with hex, hex, P-code GraphViz, Hex, Constants, ActionScript method stubs
   * optional all to single file export
 * **Frames**
-  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF (as images)
+  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF
 * **SymbolClass/ExportAssets**
   * CSV
 * Option to select export Zoom level
@@ -99,21 +98,21 @@
 <img align="right" src="images/features/exportfla.png" alt="Export menu"/>
 
 Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed XFL)
-* **Shapes** (DefineShape1-4 tags)
-* **MorphShapes** (DefineMorphShape1-2 tags)
+* **Shapes** (`DefineShape1-4` tags)
+* **MorphShapes** (`DefineMorphShape1-2` tags)
   * shape tweens
-* **Sprites** (DefineSprite tag)
-* **Buttons** (DefineButton1-2 tags)
-* **Texts** (DefineText1-2, DefineEditText tags, No TLF support)
-* **Images** (DefineBits,JPEGTables,DefineBitsJPEG2-4,DefineBitsLossless1-2 tags)
-* **Fonts** (DefineFont1-3 tags)
-* **Video** (DefineVideoStream,VideoFrame tags)
-* **Sound** (DefineSound,SoundStreamHead1-2,SoundStreamBlock tags)
-* **Scripts** (DoABC, DoABCDefine, DoInitAction, DoAction, DefineButton, SymbolClass,ExportAssets tags, BUTTONCONDACTION, CLIPACTIONRECORD)
-* **Frames** (ShowFrame,PlaceObject1-3 tags, PlaceObject4 including AMF3 instance metadata, RemoveObject1-2)
+* **Sprites** (`DefineSprite` tag)
+* **Buttons** (`DefineButton1-2` tags)
+* **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
+* **Images** (`DefineBits`, `JPEGTables`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2` tags)
+* **Fonts** (`DefineFont1-3` tags)
+* **Video** (`DefineVideoStream`, `VideoFrame` tags)
+* **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
+* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton`, `SymbolClass`, `ExportAssets` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
+* **Frames** (`ShowFrame`, `PlaceObject1-3` tags, `PlaceObject4` including AMF3 instance metadata, `RemoveObject1-2`)
   * no tween detection
   * Detecting scripts on AS3 timeline
-* Background color (SetBackgroundColor tag)
+* Background color (`SetBackgroundColor` tag)
 
 ## ActionScript Debugger
 <img align="right" src="images/features/debugger.png" alt="Debugger" width="250"/>
@@ -138,22 +137,24 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 
 * Import whole SWF
   * import from internal XML format
-* **Shapes** (DefineShape1-4 tags)
+* **Shapes** (`DefineShape1-4` tags)
   * replacing with image
   * import SVG file
-* **Texts** (DefineText1-2, DefineEditText tags, No TLF support)
+* **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
   * Editing texts and parameters (+align,move left/right buttons, optional autosave editor mode)
-* **Images** (DefineBits,DefineBitsJPEG2-4,DefineBitsLossless1-2 tags)
-  * replacing (Note: DefineBits is replaced with DefineBitsJPEG2)
-* **Fonts** (DefineFont1-3,DefineCompactedFont tags,DefineFontInfo1-2)
-  * adding new characters, replace existing characters, changing bold/italic attributes
+* **Images** (`DefineBits`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2` tags)
+  * replacing (Note: `DefineBits` is replaced with `DefineBitsJPEG2`)
+* **Fonts** (`DefineFont1-3`, `DefineCompactedFont`, `DefineFontInfo1-2`)
+  * adding new characters, replace existing characters, changing bold/italic/ascent/descent/leading/name attributes
   * Selecting import Font Face
   * Importing from TTF file
-* **Sound** (DefineSound,SoundStreamHead1-2,SoundStreamBlock tags)
+* **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
   * replacing with WAV or MP3
-* **BinaryData** (DefineBinaryData tag)
+* **BinaryData** (`DefineBinaryData` tag)
   * replacing
-* **Scripts** (DoABC,DoABCDefine,DoInitAction,DoAction tags. DefineButton,BUTTONCONDACTION, CLIPACTIONRECORD actions)
+* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction` tags. `DefineButton`, `BUTTONCONDACTION`, `CLIPACTIONRECORD` actions)
+* **Frames** (`PlaceObject1-4`)
+ * FreeTransform tool for editing place matrix
 * **Metadata tag**
 * **Other tags**
   * Editing parameters via tree editor
@@ -178,14 +179,20 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * AS3: Find multiname declaration with Ctrl+click (Local register, types, etc. too)
 * AS3: Find multiname usages (Ctrl+U)
 * AS1/2: Ctrl+click - Go to declaration of variables, registers
-* Easy editing obfuscated names with paragraph syntax (§ while§, §in+v-%§)
-* Easy editing colliding names with hash syntax (item#1)
-* Special instructions to handle unstructured code (§§pop(), §§push(x))
+* Easy editing obfuscated names with paragraph syntax (`§ while§`, `§in+v-%§`)
+* Easy editing colliding names with hash syntax (`item#1`)
+* Special instructions to handle unstructured code (`§§pop()`, `§§push(x)`)
+* Adding new AS3 classes
+* Adding new AS1/2 classes, frame/instance/button scripts
+* Show P-code graph (using GraphViz)
+* Adding new AS3 trait
+* Remove AS3 trait
 
 ## Tools
 <img align="right" src="images/features/proxy.png" alt="Builtin proxy" width="400" />
 
 * Search text in ActionScript source or text tags (can use regular expression)
+  * Option to load previous search results
 * Search by all P-code files (AS1/2 only)
 * Go to Document class (AS3)
 * [Proxy](Feature.Proxy)
@@ -194,10 +201,6 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * Found SWF files can be edited in place and then served via proxy again
 * [Search memory](Feature.Search-memory)
   * Search SWFs in other processes memory
-* Search browser cache
-  * Search SWFs in web browser cache
-  * Supported browsers: Mozilla Firefox, Google Chrome/Chromium
-  * (removed in 7.x, not updated for newer browser cache formats)
 * Deobfuscation
   * AS3 P-code deobfuscation (Few technics to remove dead code inserted by obfuscators)
   * Globally rename identifier
@@ -212,8 +215,6 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * Application can automatically remove dead code and other obfuscated code. This is off by default as it can break decompilation of regular files.
 * Simplify Expressions
   * Complex (often obfuscated) expressions are simplified to (usually)one value to make code more clear
-* Use Own flash Viewer
-  * On windows platform, internal Flash viewer can be used so flash content can be displayed without Adobe Flash Player. On other platforms, internal viewer is on by default.
 * Parallel SpeedUp
   * Application can use parallel approach (threads) for reading SWF/decompilation to be faster
 * Disable decompilation
@@ -234,7 +235,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 ## Other
 
 * Displaying tags coming from imported assets
-* Removing tags via right click context menu in tag tree
+* Removing tags or other items via right click context menu in tag tree
 * Move or copy tag to another SWF
 * Enable debugging on SWF file - inject line/file information (commandline)
 * [Commandline arguments](Commandline-arguments) support
