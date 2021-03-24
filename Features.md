@@ -154,7 +154,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * replacing
 * **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction` tags. `DefineButton`, `BUTTONCONDACTION`, `CLIPACTIONRECORD` actions)
 * **Frames** (`PlaceObject1-4`)
- * FreeTransform tool for editing place matrix
+  * FreeTransform tool for editing place matrix
 * **Metadata tag**
 * **Other tags**
   * Editing parameters via tree editor
