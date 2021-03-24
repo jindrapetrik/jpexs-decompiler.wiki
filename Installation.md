@@ -1,11 +1,11 @@
 # How to install
 ## Windows
 - download **EXE installer** and follow instructions
-- the installer should detect installed Java and FlashPlayer ActiveX component
+- you need Java 8 or later to run the app (see below)
 
 ## Linux debian based
 - download and install **DEB package**
-- it depends on Java 8 or later from Oracle or OpenJDK
+- it depends on Java 8 or later from Oracle or OpenJDK (see below)
 - to run application, start `ffdec.sh`
 
 ## other Linux
@@ -15,7 +15,7 @@
 - to run application, start `ffdec.sh`
 
 ## Mac OS X
-- ensure you have Oracle JDK8 or later installed
+- ensure you have Oracle JDK8 or later installed (see below)
 - download **Mac OS X Application (zipped)**
 - in Finder, right click downloaded file and select `Open`. Message that FFDec comes from unidentified developer will appear. Click `Open` button in that dialog. (Look on [tutorial on iMore website](http://www.imore.com/how-open-apps-unidentified-developer-os-x-mountain-lion))
 - optional: **Mac OS X Installer (pkg)** is also available for download.
@@ -24,6 +24,12 @@
 - download ZIP version
 - unpack it to directory of your needs.
 - to run application, run `java -jar ffdec.jar` in the app directory.
+
+# Java
+If the application won't start, it may be caused by missing Java.
+You can download Java on https://www.java.com/download/
+
+Java 8 or later is required.
 
 # How to uninstall
 ## Windows
