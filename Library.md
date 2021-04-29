@@ -51,6 +51,32 @@ public class Test {
     }
 }
 ```
+
+## SWF modification
+```java
+import com.jpexs.decompiler.flash.tags.base.PlaceObjectTypeTag;
+import com.jpexs.decompiler.flash.types.MATRIX;
+  ...
+  SWF swf = new SWF(fis, true); 
+  for (Tag t : swf.getTags()) {                
+      if (t instanceof PlaceObjectTypeTag) { //Find all PlaceObject(1,2,3,4) tags
+          PlaceObjectTypeTag po = (PlaceObjectTypeTag)t;
+          MATRIX mat = po.getMatrix();
+          if (mat != null) {
+              mat.translateX += 2000; //move 100 pixels to right
+          }
+          po.setModified(true); //CRUCIAL to call on every modified tag, otherwise it won't save
+      }
+  }
+  
+  OutputStream os = new FileOutputStream("data/file_modified.swf");
+  try {
+      swf.saveTo(os);
+  } catch (IOException e) {
+      System.out.println("ERROR: Error during SWF saving");
+  }
+...
+```
 ## Usefull packages and classes
 ### `com.jpexs.decompiler.flash` - SWF reading and writing
 * `SWF` - Basic class for SWF manipulation
