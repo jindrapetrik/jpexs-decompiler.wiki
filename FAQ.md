@@ -44,3 +44,15 @@ B) Also, there exist few special instructions/functions with prefix §§:
 
 These functions usually pop out when you try to decompile some obfuscated / unstructured code.
 You can try Settings/Automatic deobfuscation option for handle some kinds of this code properly.
+
+## What's that weird escape sequence `\{NN}C`, `\{120}H`, etc.?
+To avoid displaying long obfuscated names, FFDec can use so called repeating escape sequence `\{NN}C`,
+for example `\{50}K` means 50 `K` characters in a row.
+
+These escape sequences are used in obfuscated names (like `§ bad\{75} - *name§`)
+and also in P-code for all strings (like `"string of \{150}L"`).
+
+Default limit is 20 consequent characters - all above will be shortened with the escape.
+The limit can be raised in Advanced settings / Limits.
+
+This is the way to safely display and edit long obfuscated identifiers consisting of same characters.
