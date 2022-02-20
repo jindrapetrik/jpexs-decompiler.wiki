@@ -16,6 +16,22 @@ Try asking in the issue tracker. Decompiler is opensource, you can also implemen
 ## Do you fix bugs?
 I try to fix them. Please use issue tracker to report them.
 
+## Why don't you use GitHub issues section - why custom issue tracker?
+Our custom issue tracker is not the best site ever made, but besides Github issues, it provides us with some special advantages,
+like private issues (the one visible only to developers, not public).
+
+In the past, I thought many times about migrating to GitHub issues,
+but there is the problem with private issues, I don't know how to handle that.
+That would mean to disable private issues.
+To my knowledge, GitHub does not provide such functionality.
+
+The secondary problem is issue numbering,
+as some issue numbers in the GitHub are already taken by pull requests,
+we cannot easily import all issue numbers 1:1,
+which is really bad.
+
+I also do not want to have two separate issue tracking systems - with two issue numberings.
+
 ## Is there a documentation for FFDec library?
 Actually, there is some info on [Library](Library) page.
 
