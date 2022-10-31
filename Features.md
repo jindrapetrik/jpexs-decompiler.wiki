@@ -243,6 +243,8 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 
 ## Other
 
+<img align="right" src="images/features/contextmenu.png" alt="Context menu" width="400" />
+
 * Displaying tags coming from imported assets
 * Removing tags or other items
 * Move tag to specified position with select position dialog
@@ -253,4 +255,3 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Enable debugging on SWF file - inject line/file information (commandline)
 * [Commandline arguments](Commandline-arguments) support
 
-<img src="images/features/contextmenu.png" alt="Context menu" width="400" />
