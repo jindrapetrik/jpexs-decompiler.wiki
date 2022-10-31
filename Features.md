@@ -234,12 +234,14 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 
 ## Tag list view
 <img align="right" src="images/features/taglist.png" alt="Tag list view" width="400" />
+
 * Special mode where you see exactly how tags are ordered in the SWF file
 * You can easily switch between this mode and Resources (folders) view
 * Tag can be added at exact position
 
 ## Other
 <img align="right" src="images/features/contextmenu.png" alt="Context menu" width="400" />
+
 * Displaying tags coming from imported assets
 * Removing tags or other items
 * Move tag to specified position with select position dialog
