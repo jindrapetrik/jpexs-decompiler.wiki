@@ -42,7 +42,7 @@
 * **Sprites** (`DefineSprite` tag)
 * **Buttons** (`DefineButton1-2` tags)
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
-* **Images** (`DefineBits`,`JPEGTables`,`DefineBitsJPEG2-4`,`DefineBitsLossless1-2` tags)
+* **Images** (`DefineBits`,`JPEGTables`,`DefineBitsJPEG2-4`,`DefineBitsLossless1-2`,`DefineExternalImage1-2`,`DefineSubImage` tags)
 * **Fonts** (`DefineFont1-3`,`DefineCompactedFont`,`DefineFontInfo1-2`,`DefineFontName` tags)
   * Name, Characters preview, ascent, descent, leading, bold/italic flags
 * **Video** (`DefineVideoStream`,`VideoFrame` tags)
@@ -232,11 +232,19 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 
 <img src="images/features/settings.png" alt="Settings panel"/>
 
+## Tag list view
+* Special mode where you see exactly how tags are ordered in the SWF file
+* You can easily switch between this mode and Resources (folders) view
+
 ## Other
 
 * Displaying tags coming from imported assets
-* Removing tags or other items via right click context menu in tag tree
+* Removing tags or other items
+* Move tag to specified position
 * Move or copy tag to another SWF
+* Cloning tags and frames
+* Adding new tags and frames
+* Replacing character references
 * Enable debugging on SWF file - inject line/file information (commandline)
 * [Commandline arguments](Commandline-arguments) support
 
