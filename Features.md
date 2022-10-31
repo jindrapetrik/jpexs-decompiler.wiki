@@ -233,7 +233,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 <img src="images/features/settings.png" alt="Settings panel"/>
 
 ## Tag list view
-<img align="right" src="images/features/taglist.png" alt="Tag list view" width="400" />
+<img align="right" src="images/features/taglist.png" alt="Tag list view" width="250" />
 
 * Special mode where you see exactly how tags are ordered in the SWF file
 * You can easily switch between this mode and Resources (folders) view
