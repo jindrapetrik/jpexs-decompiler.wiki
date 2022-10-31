@@ -240,6 +240,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Tag can be added at exact position
 
 <br clear="all">
+
 ## Other
 
 * Displaying tags coming from imported assets
