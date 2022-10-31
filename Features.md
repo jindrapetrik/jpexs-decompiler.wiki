@@ -158,7 +158,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * **Metadata tag**
 * **Other tags**
   * Editing parameters via tree editor
-* Adding New tags
+* Adding new tags and frames
 * Editing instance metadata (AMF3) in PlaceObject4 tag
 * SWF header
   * Changing width/height of SWF, SWF version or framerate
@@ -250,7 +250,6 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Move tag to specified position with select position dialog
 * Move or copy tag to another SWF
 * Cloning tags and frames
-* Adding new tags and frames
 * Replacing character references
 * Enable debugging on SWF file - inject line/file information (commandline)
 * [Commandline arguments](Commandline-arguments) support
