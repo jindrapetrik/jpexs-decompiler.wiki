@@ -239,9 +239,8 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * You can easily switch between this mode and Resources (folders) view
 * Tag can be added at exact position
 
-
+<br clear="all">
 ## Other
-<img src="images/features/contextmenu.png" alt="Context menu" width="400" />
 
 * Displaying tags coming from imported assets
 * Removing tags or other items
@@ -253,3 +252,4 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Enable debugging on SWF file - inject line/file information (commandline)
 * [Commandline arguments](Commandline-arguments) support
 
+<img src="images/features/contextmenu.png" alt="Context menu" width="400" />
