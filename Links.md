@@ -32,6 +32,6 @@ Useful tools with no funds needed.
 
 ## Paid
 If money is no problem for you, maybe following decompilers will be handy too:
-* Action Script Viewer - [http://www.buraks.com/asv/](http://www.buraks.com/asv/)
+* Action Script Viewer - [http://www.buraks.com/asv/](http://www.buraks.com/asv/) - **FREE for noncommercial use since January 2022**
 * Sothink SWF Decompiler - [http://www.sothink.com/product/flashdecompiler/](http://www.sothink.com/product/flashdecompiler/)
 * Flash Decompiler Trillix - [http://www.flash-decompiler.com/](http://www.flash-decompiler.com/)
