@@ -41,6 +41,7 @@
 * **MorphShapes** (`DefineMorphShape1-2` tags)
 * **Sprites** (`DefineSprite` tag)
 * **Buttons** (`DefineButton1-2` tags)
+  * Show individual `BUTTONRECORD` items
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
 * **Images** (`DefineBits`,`JPEGTables`,`DefineBitsJPEG2-4`,`DefineBitsLossless1-2`,`DefineExternalImage1-2`,`DefineSubImage` tags)
 * **Fonts** (`DefineFont1-3`,`DefineCompactedFont`,`DefineFontInfo1-2`,`DefineFontName` tags)
@@ -238,6 +239,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Special mode where you see exactly how tags are ordered in the SWF file
 * You can easily switch between this mode and Resources (folders) view
 * Tag can be added at exact position
+* Allows moving tags with drag and drop
 
 <br clear="all">
 
@@ -249,6 +251,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Removing tags or other items
 * Move tag to specified position with select position dialog
 * Move or copy tag to another SWF
+* Copy tags to tag clipboard and paste them elsewhere
 * Cloning tags and frames
 * Replacing character references
 * Enable debugging on SWF file - inject line/file information (commandline)
