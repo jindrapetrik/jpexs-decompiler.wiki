@@ -20,6 +20,7 @@
         button - Buttons (Default format: PNG)
         sound - Sounds (Default format: MP3/WAV/FLV only sound)
         binaryData - Binary data (Default format:  Raw data)
+        symbolClass - Symbol-Class mapping (Default format: CSV)
         text - Texts (Default format: Plain text)
         all - Every resource (but not FLA and XFL)
         fla - Everything to FLA compressed format
@@ -97,9 +98,9 @@
  10) -dumpSWF <infile>
   ...dumps list of SWF tags to console
  11) -dumpAS2 <infile>
-  ...dumps list of AS1/2 sctipts to console
+  ...dumps list of AS1/2 scripts to console
  12) -dumpAS3 <infile>
-  ...dumps list of AS3 sctipts to console
+  ...dumps list of AS3 scripts to console
  13) -compress <infile> <outfile> [(zlib|lzma)]
   ...Compress SWF <infile> and save it to <outfile>. If <infile> is already compressed, it will be re-compressed. Default compression method is ZLIB
  14) -decompress <infile> <outfile>
@@ -117,7 +118,7 @@
  19) -renameInvalidIdentifiers (typeNumber|randomWord) <infile> <outfile>
   ...Renames the invalid identifiers in <infile> and save it to <outfile>
  20) -config key=value[,key2=value2][,key3=value3...] [other parameters]
-  ...Sets configuration values. Available keys[current setting]: decompile[true] parallelSpeedUp[true] internalFlashViewer[false] autoDeobfuscate[true] cacheOnDisk[false] cacheImages[false] overwriteExistingFiles[true] autoRenameIdentifiers[false] decimalAddress[false] showAllAddresses[false] smartNumberFormatting[false] enableScriptInitializerDisplay[false] resolveConstants[true] textExportSingleFile[false] scriptExportSingleFile[false] packJavaScripts[true] showMethodBodyId[false] getLocalNamesFromDebugInfo[true] ignoreCLikePackages[false] shapeImport.useNonSmoothedFill[false]
+  ...Sets configuration values. Use -listconfigs command to list the available configuration settings.
     Values are boolean, you can use 0/1, true/false, on/off or yes/no.
     If no other parameters passed, configuration is saved. Otherwise it is used only once.
     DO NOT PUT space between comma (,) and next value.
@@ -141,35 +142,37 @@
  ...<format> parameter can be specified for Image and Shape tags
  ...valid formats: lossless, lossless2, jpeg2, jpeg3, jpeg4
  ...<methodBodyIndexN> parameter should be specified if and only if the imported entity is an AS3 P-Code
- 29) -replaceAlpha <infile> <outfile> <imageId1> <importDataFile1> [<imageId2> <importDataFile2>]...
+ 29) -replace <infile> <outfile> <argsfile>
+ ... same as -replace command, but the rest of arguments is read as lines from a text file <argsfile>
+ 30) -replaceAlpha <infile> <outfile> <imageId1> <importDataFile1> [<imageId2> <importDataFile2>]...
  ...replaces the alpha channel of the specified JPEG3 or JPEG4 tag
- 30) -replaceCharacter <infile> <outfile> <characterId1> <newCharacterId1> [<characterId2> <newCharacterId2>]...
- ...replaces a character tag with another chatacter tag from the same SWF
- 31) -replaceCharacterId <infile> <outfile> <oldId1>,<newId1>,<oldId2>,<newId2>... or
- 32) -replaceCharacterId <infile> <outfile> (pack|sort)
+ 31) -replaceCharacter <infile> <outfile> <characterId1> <newCharacterId1> [<characterId2> <newCharacterId2>]...
+ ...replaces a character tag with another character tag from the same SWF
+ 32) -replaceCharacterId <infile> <outfile> <oldId1>,<newId1>,<oldId2>,<newId2>... or
+ 33) -replaceCharacterId <infile> <outfile> (pack|sort)
  ...replaces the <oldId1> character id with <newId1>
  ...pack: removes the spaces between the character ids (1,4,3 => 1,3,2)
- ...sort: assigns increasing IDs to the chatacter tags + pack (1,4,3 => 1,2,3)
+ ...sort: assigns increasing IDs to the character tags + pack (1,4,3 => 1,2,3)
     DO NOT PUT space between comma (,) and next value.
- 33) -remove <infile> <outfile> <tagNo1> [<tagNo2>]...
+ 34) -remove <infile> <outfile> <tagNo1> [<tagNo2>]...
  ...removes a tag from the SWF
- 34) -removeCharacter[WithDependencies] <infile> <outfile> <characterId1> [<characterId2>]...
+ 35) -removeCharacter[WithDependencies] <infile> <outfile> <characterId1> [<characterId2>]...
  ...removes a character tag from the SWF
- 35) -importScript <infile> <outfile> <scriptsfolder>
+ 36) -importScript <infile> <outfile> <scriptsfolder>
  ...imports scripts to <infile> and saves the result to <outfile>
- 36) -deobfuscate <level> <infile> <outfile>
+ 37) -deobfuscate <level> <infile> <outfile>
   ...Deobfuscates AS3 P-code in <infile> and saves result to <outfile>
   ...<level> can be one of: controlflow/3/max, traps/2, deadcode/1
   ...WARNING: The deobfuscation result is still probably far enough to be openable by other decompilers.
- 37) -enabledebugging [-injectas3|-generateswd] [-pcode] <infile> <outfile>
+ 38) -enabledebugging [-injectas3|-generateswd] [-pcode] <infile> <outfile>
   ...Enables debugging for <infile> and saves result to <outfile>
   ...-injectas3 (optional) causes debugfile and debugline instructions to be injected into the code to match decompiled/pcode source.
   ...-generateswd (optional) parameter creates SWD file needed for AS1/2 debugging. for <outfile.swf>, <outfile.swd> is generated
   ...-pcode (optional) parameter specified after -injectas3 or -generateswd causes lines to be handled as lines in P-code => All P-code lines are injected, etc.
   ...WARNING: Injected/SWD script filenames may be different than from standard compiler
- 38) -custom <customparameter1> [<customparameter2>]...
+ 39) -custom <customparameter1> [<customparameter2>]...
   ...Forwards all parameters after the -custom parameter to the plugins
- 39) -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
+ 40) -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
   ...Generate documentation
   ...-type <type> Selects documentation type
   ...<type> can be currently only: as3.pcode.instructions for list of ActionScript3 AVM2 instructions
@@ -179,14 +182,14 @@
   ...-locale <locale> (optional) Override default locale
   ...<locale> is localization identifier, en for english for example
   ...<format> is currently only html
- 40) -getInstanceMetadata -instance <instanceName> [-outputFormat <outputFormat>] [-key <key> ] [-datafile <datafile>] <swffile>
+ 41) -getInstanceMetadata -instance <instanceName> [-outputFormat <outputFormat>] [-key <key> ] [-datafile <datafile>] <swffile>
   ...reads instance metadata
   ...-instance <instanceName>: name of instance to fetch metadata from
   ...-outputFormat <outputFormat> (optional): format of output - one of: jslike|raw. Default is jslike.
   ...- key <key> (optional): name of subkey to display. When present, only value from subkey <key> is shown, whole object value otherwise.
   ...-datafile <datafile> (optional): File to write the data to. If ommited, stdout is used.
   ...<swffile>: SWF file to read metadata from
- 41) -setInstanceMetadata -instance <instanceName>  [-inputFormat <inputFormat>] [-key <key> ] [-value <value> | -datafile <datafile>] [-outfile <outFile>] <swffile>
+ 42) -setInstanceMetadata -instance <instanceName>  [-inputFormat <inputFormat>] [-key <key> ] [-value <value> | -datafile <datafile>] [-outfile <outFile>] <swffile>
   ...adds metadata to instance
   ...-instance <instanceName>: name of instance to replace data in
   ...-inputFormat <inputFormat>: format of input data - one of: jslike|raw. Default is jslike.
@@ -197,25 +200,31 @@
   ...If no -value or -infile parameter present, the value to set is taken from stdin.
   ...-outfile <outfile> (optional): Where to save resulting file. If ommited, original SWF file is overwritten.
   ...<swffile>: SWF file to search instance in
- 42) -removeInstanceMetadata -instance <instanceName> [-key <key> ] [-outfile <outFile>] <swffile>
+ 43) -removeInstanceMetadata -instance <instanceName> [-key <key> ] [-outfile <outFile>] <swffile>
   ...removes metadata from instance
   ...-instance <instanceName>: name of instance to remove data from
   ...- key <key> (optional): name of subkey to remove. When present, only the value from subkey <key> of the AMF object is removed.
             Otherwise all metadata are removed from the instance.
   ...-outfile <outfile> (optional): Where to save resulting file. If ommited, original SWF file is overwritten.
   ...<swffile>: SWF file to search instance in
- 43) -linkReport [-outfile <outfile>] <swffile>
+ 44) -linkReport [-outfile <outfile>] <swffile>
   ...generates linker report for the swffile
   ...-outfile <outfile> (optional): Saves XML report to <outfile>. When ommited, the report is printed to stdout.
   ...<swffile>: SWF file to search instance in
- 44) -swf2swc <outfile> <swffile>
+ 45) -swf2swc <outfile> <swffile>
   ...generates SWC file from SWF
   ...<outfile>: Where to save SWC file
   ...<swffile>: Input SWF file
- 45) -abcmerge <outfile> <swffile>
+ 46) -abcmerge <outfile> <swffile>
   ...merge all ABC tags in SWF file to one
   ...<outfile>: Where to save merged file
   ...<swffile>: Input SWF file
+ 47) -swf2exe <exportMode> <outfile> <swffile>
+ ...export SWF to executable file
+ ...<exportMode>: wrapper|projector_win||projector_mac|projector_linux
+ 48) -charset <charsetName>
+ ...sets desired character set for reading/writing SWF files with SWF version <= 5
+   (use in combination with other commands)
 
 Examples:
 java -jar ffdec.jar myfile.swf
@@ -244,6 +253,8 @@ java -jar ffdec.jar -setInstanceMetadata -instance myobj -key mykey -value 1234 
 java -jar ffdec.jar -setInstanceMetadata -instance myobj -key my -inputFormat raw -datafile value.amf -outfile modified.swf myfile.swf
 java -jar ffdec.jar -removeInstanceMetadata -instance myobj -key mykey -outfile result.swf myfile.swf
 java -jar ffdec.jar -removeInstanceMetadata -instance myobj myfile.swf
+java -jar ffdec.jar -swf2exe wrapper result.exe myfile.swf
 
 Instead of "java -jar ffdec.jar" you can use ffdec.bat on Windows, ffdec.sh on Linux/MacOs
+You can use special value "/dev/stdin" for input files to read data from standard input (even on Windows)
 ```
