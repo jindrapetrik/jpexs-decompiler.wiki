@@ -54,7 +54,6 @@
 * **BinaryData** (`DefineBinaryData` tag)
 * **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript source, P-code, Hex, Constant pool, Control Flow Graph, Display file offset (AS2)
-  * Display packages in tree or flattened mode
 * **Frames** (`ShowFrame`, `PlaceObject1-4` tags, `RemoveObject1-2`)
 * Whole SWF preview
 * Hexadecimal dump view of all tags / SWF nodes
@@ -226,14 +225,16 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * Application can use parallel approach (threads) for reading SWF/decompilation to be faster
 * Disable decompilation
   * AS decompilation can be disabled so only P-code is visible. This can be used if decompilation takes much time for example.
-* Add FFDec to SWF files context menu
-  * On windows platform, this can add "Open with FFDec" right click context menu to windows explorer
 * Highlight document class on startup
   * FFDec can jump directly to AS3 document class after SWF opening
 * Auto rename identifiers
   * On SWF opening, automatically execute "rename invalid identifiers" operation
 * Open loaded SWFs while playing
   * If you run SWF with Run command in the menu or display in FlashPlayer in the FFDec, all SWFs which are loaded inside ActionScript while run will be then opened in FFDec. This applies to encrypted SWFs loaded from DefineBinaryData tags too. Useful for any kind of AS3 loader.
+* Flatten ActionScript packages
+  * ActionScript packages can be displayed either in package tree or in so called flattened mode, in which each package is shown as single line.
+* Add FFDec to SWF files context menu
+  * On windows platform, this can add "Open with FFDec" right click context menu to windows explorer
 * Change language
 * Advanced configuration for experts
 
