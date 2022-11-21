@@ -164,7 +164,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * **Other tags**
   * Editing parameters via tree editor
 * Adding new tags and frames
-* Editing instance metadata (AMF3) in PlaceObject4 tag
+* Editing instance metadata (AMF3) in `PlaceObject4` tag
 * SWF header
   * Changing width/height of SWF, SWF version or framerate
   * Changing compression type
