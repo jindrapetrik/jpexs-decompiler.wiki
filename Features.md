@@ -32,6 +32,8 @@
 * Opening binary files to search SWFs inside them
 * SWF files hidden in DefineBinaryData tags can be opened too (no decryption support)
 * Open other SWF files loaded during playback - can bypass many loaders
+* Open ActionScript byte code files (*.ABC)
+* Create new SWF files
 
 ## Displaying SWF objects
 <img align="right" src="images/features/display.png" alt="SWF Display screenshot (MorphShape)" width="250" />
@@ -43,15 +45,16 @@
 * **Buttons** (`DefineButton1-2` tags)
   * Show individual `BUTTONRECORD` items
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
-* **Images** (`DefineBits`,`JPEGTables`,`DefineBitsJPEG2-4`,`DefineBitsLossless1-2`,`DefineExternalImage1-2`,`DefineSubImage` tags)
-* **Fonts** (`DefineFont1-3`,`DefineCompactedFont`,`DefineFontInfo1-2`,`DefineFontName` tags)
+* **Images** (`DefineBits`, `JPEGTables`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2`, `DefineExternalImage1-2`, `DefineSubImage` tags)
+* **Fonts** (`DefineFont1-3`, `DefineCompactedFont`, `DefineFontInfo1-2`, `DefineFontName` tags)
   * Name, Characters preview, ascent, descent, leading, bold/italic flags
-* **Video** (`DefineVideoStream`,`VideoFrame` tags)
-* **Sound** (`DefineSound`,`SoundStreamHead1-2`,`SoundStreamBlock` tags)
+* **Video** (`DefineVideoStream`, `VideoFrame` tags)
+* **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
   * Show basic codec info
 * **BinaryData** (`DefineBinaryData` tag)
 * **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript source, P-code, Hex, Constant pool, Control Flow Graph, Display file offset (AS2)
+  * Display packages in tree or flattened mode
 * **Frames** (`ShowFrame`, `PlaceObject1-4` tags, `RemoveObject1-2`)
 * Whole SWF preview
 * Hexadecimal dump view of all tags / SWF nodes
@@ -89,6 +92,7 @@
 * **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript, P-code, P-code with hex, hex, P-code GraphViz, Hex, Constants, ActionScript method stubs
   * optional all to single file export
+  * Export to ABC file
 * **Frames**
   * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF
 * **SymbolClass/ExportAssets**
@@ -143,7 +147,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * import SVG file
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
   * Editing texts and parameters (+align,move left/right buttons, optional autosave editor mode)
-* **Images** (`DefineBits`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2` tags)
+* **Images** (`DefineBits`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2`, `DefineExternalImage1-2`, `DefineSubImage` tags)
   * replacing (Note: `DefineBits` is replaced with `DefineBitsJPEG2`)
 * **Fonts** (`DefineFont1-3`, `DefineCompactedFont`, `DefineFontInfo1-2`)
   * adding new characters, replace existing characters, changing bold/italic/ascent/descent/leading/name attributes
@@ -164,6 +168,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * SWF header
   * Changing width/height of SWF, SWF version or framerate
   * Changing compression type
+* Bulk import texts, scripts, images, shapes
 
 ## Editing ActionScript
 <img align="right" src="images/features/editas.png" alt="Editing ActionScript" width="400" />
@@ -188,6 +193,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Show P-code graph (using GraphViz)
 * Adding new AS3 trait
 * Remove AS3 trait
+* Choose whether to use Flash (`playerglobal.swc`) or AIR (`airglobal.swc`) library
 
 ## Tools
 <img align="right" src="images/features/proxy.png" alt="Builtin proxy" width="400" />
@@ -256,4 +262,6 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Replacing character references
 * Enable debugging on SWF file - inject line/file information (commandline)
 * [Commandline arguments](Commandline-arguments) support
+* Enable/disable subsprite animation
+
 
