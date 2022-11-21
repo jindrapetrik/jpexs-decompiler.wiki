@@ -52,7 +52,7 @@
 * **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
   * Show basic codec info
 * **BinaryData** (`DefineBinaryData` tag)
-* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
+* **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript source, P-code, Hex, Constant pool, Control Flow Graph, Display file offset (AS2)
   * Display packages in tree or flattened mode
 * **Frames** (`ShowFrame`, `PlaceObject1-4` tags, `RemoveObject1-2`)
@@ -89,7 +89,7 @@
 * **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
   * MP3, WAV, FLV
 * **BinaryData** (`DefineBinaryData` tag)
-* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
+* **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript, P-code, P-code with hex, hex, P-code GraphViz, Hex, Constants, ActionScript method stubs
   * optional all to single file export
   * Export to ABC file
@@ -113,7 +113,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * **Fonts** (`DefineFont1-3` tags)
 * **Video** (`DefineVideoStream`, `VideoFrame` tags)
 * **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
-* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction`, `DefineButton`, `SymbolClass`, `ExportAssets` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
+* **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton`, `SymbolClass`, `ExportAssets` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
 * **Frames** (`ShowFrame`, `PlaceObject1-3` tags, `PlaceObject4` including AMF3 instance metadata, `RemoveObject1-2`)
   * no tween detection
   * Detecting scripts on AS3 timeline
@@ -157,7 +157,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * replacing with WAV or MP3
 * **BinaryData** (`DefineBinaryData` tag)
   * replacing
-* **Scripts** (`DoABC`, `DoABCDefine`, `DoInitAction`, `DoAction` tags. `DefineButton`, `BUTTONCONDACTION`, `CLIPACTIONRECORD` actions)
+* **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction` tags. `DefineButton`, `BUTTONCONDACTION`, `CLIPACTIONRECORD` actions)
 * **Frames** (`PlaceObject1-4`)
   * FreeTransform tool for editing place matrix
 * **Metadata tag**
