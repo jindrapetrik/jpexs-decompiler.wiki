@@ -35,6 +35,12 @@ I also do not want to have two separate issue tracking systems - with two issue 
 ## Is there a documentation for FFDec library?
 Actually, there is some info on [Library](Library) page.
 
+## Can you export to FLA format CS4 or lower, Flash 8, etc. ?
+No, not easily. FLA files before CS5 are binary files without any documentation released so we cannot easily generate such files.
+FLA files CS5 or newer are based on XML, so easy to read and understand and thus generate.
+Only way to get pass this is reverse engineer old FLA format by generating these FLA files in some Flash generator and study the binary content,
+but it is hard, because noone knows meaning of every bytes. Commercial decompilers like Sothink or Trillix probably have a partnership with Adobe which gives them the specs for bunch of money. (speculation, I don't know where they got it)
+
 ## What's that thing with § character in scripts?
 A) Variable identifiers which have invalid characters in their name are displayed in the form `§name§` (for example `§s-r/rg§` ).
 This allows easier direct editation.
