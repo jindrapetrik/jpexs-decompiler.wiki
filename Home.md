@@ -17,7 +17,6 @@ Opensource flash SWF decompiler and editor. Extract resources, convert SWF to FL
 * Displaying SWF resources (shapes, sprites, fonts, buttons...)
 * Editation of instance metadata
 * Hexadecimal dump view with color hilighting also available
-* Built-in proxy server for editing SWF files which come through it
 * Java based code which supports multiple platforms
 * Multilanguage support (see [language list](Supported-languages))
 * Can decompile some kinds of obfuscated code too.
