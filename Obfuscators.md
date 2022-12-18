@@ -1,4 +1,3 @@
-# Obfuscator comparison in FFDec
 This page contains list of obfuscators with a description of some tricks they use and how FFDec handle it.
 
 ## Method of testing
