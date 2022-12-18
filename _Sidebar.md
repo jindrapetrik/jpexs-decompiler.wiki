@@ -8,5 +8,6 @@
   * [Search memory Tool](Feature.Search-memory)
   * [Commandline arguments](Commandline-arguments)
 * [FFDec Library](Library)
+* [Obfuscators comparison](Obfuscators)
 * [Frequently Asked Questions](FAQ)
 * [Links](Links)
