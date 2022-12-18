@@ -113,6 +113,7 @@ Also few `try..finally` clauses not properly handled
 - Adds some dead code.
 
 **FFDec result:** Code displayed, `try..finally` clause can be damaged. Also some nested while(true) loops added where they should not be.
+I also think that the while(true) loops adding is a bug in the secureSWF as debug flash player shows stack unbalanced error for this method.
 
 **Needed work:** Fix `try..finally` clauses. Fix nested loops, but how?
 
