@@ -24,7 +24,7 @@ When secured SWF contained a loader, FFDecs feature "Open loaded SWFs while play
 - Magic Hills SWF Protection 2.6 Trial
 
 ## Tested decompiler
-- JPEXS Free Flash Decompiler version 17.0.4 nightly 2330
+- JPEXS Free Flash Decompiler version 17.0.4 nightly 2332 (2022-12-18)
 
 ## Results
 ### Amayeta SWF Encrypt 7.0 Trial
@@ -95,9 +95,7 @@ Also few `try..finally` clauses not properly handled
 #### AS3
 - Modifies code with conditions `if(false) return;`
 
-**FFDec result:** Code displayed, `try..finally` clause can be damaged.
-
-**Needed work:** Fix `try..finally` clauses.
+**FFDec result:** Code displayed
 
 ### Eramsoft SWF Defender 1.3.19 Demo
 - same as Eramsoft Flash Secure Optimizer
@@ -106,7 +104,7 @@ Also few `try..finally` clauses not properly handled
 #### AS1/2
 - Modifies code with if conditions based on operations like &, ^ or comparison on numbers.
 
-**FFDec result:** Code displayed, some pushed values like true/false is left in the code.
+**FFDec result:** Code displayed. some pushed values like true/false is left in the code.
 
 **Needed work:** Removing pushed true/false left.
 
@@ -114,9 +112,9 @@ Also few `try..finally` clauses not properly handled
 - Modifies code with checks for undefined registers.
 - Adds some dead code.
 
-**FFDec result:** Code displayed, `try..finally` clause can be damaged.
+**FFDec result:** Code displayed, `try..finally` clause can be damaged. Also some nested while(true) loops added where they should not be.
 
-**Needed work:** Fix `try..finally` clauses.
+**Needed work:** Fix `try..finally` clauses. Fix nested loops, but how?
 
 ### Leawo SWF Encrypt 1.2.0.0 Unregistered
 #### AS1/2
