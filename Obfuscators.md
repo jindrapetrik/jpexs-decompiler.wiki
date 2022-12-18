@@ -40,7 +40,7 @@ When secured SWF contained a loader, FFDecs feature "Open loaded SWFs while play
 
 #### AS3
 - Modifies code with if simple conditions - `if(true)`, `if (false)`, simple number comparison.
-- For some reasons, the obfuscator crashes when attempting to secure AS3 SWFs with higher SWF version. This we modified the as3.swf to have version 11.
+- For some reasons, the obfuscator crashes when attempting to secure AS3 SWFs with higher SWF version. Thus we modified the as3.swf to have version 11.
 
 **FFDec result:** Code displayed
 
