@@ -7,6 +7,7 @@
   * [Proxy Tool](Feature.Proxy)
   * [Search memory Tool](Feature.Search-memory)
   * [Commandline arguments](Commandline-arguments)
+* [Key shortcuts](Key-shortcuts)
 * [FFDec Library](Library)
 * [Obfuscators comparison](Obfuscators)
 * [Frequently Asked Questions](FAQ)
