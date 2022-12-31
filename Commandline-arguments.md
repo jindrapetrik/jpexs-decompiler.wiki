@@ -161,27 +161,31 @@
  ...removes a character tag from the SWF
  36) -importSymbolClass <infile> <outfile> <symbolclassfile>
  ...imports Symbol-Class mapping to <infile> and saves the result to <outfile>
- 37) -importShapes <infile> <outfile> [nofill] <shapesfolder>
+ 37) -importMovies <infile> <outfile> <moviesfolder>
+ ...imports movies to <infile> and saves the result to <outfile>
+ 38) -importSounds <infile> <outfile> <soundsfolder>
+ ...imports sounds to <infile> and saves the result to <outfile>
+ 39) -importShapes <infile> <outfile> [nofill] <shapesfolder>
  ...imports shapes to <infile> and saves the result to <outfile>
- 38) -importImages <infile> <outfile> <imagesfolder>
+ 40) -importImages <infile> <outfile> <imagesfolder>
  ...imports images to <infile> and saves the result to <outfile>
- 39) -importText <infile> <outfile> <textsfolder>
+ 41) -importText <infile> <outfile> <textsfolder>
  ...imports texts to <infile> and saves the result to <outfile>
- 40) -importScript <infile> <outfile> <scriptsfolder>
+ 42) -importScript <infile> <outfile> <scriptsfolder>
  ...imports scripts to <infile> and saves the result to <outfile>
- 41) -deobfuscate <level> <infile> <outfile>
+ 43) -deobfuscate <level> <infile> <outfile>
   ...Deobfuscates AS3 P-code in <infile> and saves result to <outfile>
   ...<level> can be one of: traps/2/max, deadcode/1
   ...WARNING: The deobfuscation result is still probably far enough to be openable by other decompilers.
- 42) -enabledebugging [-injectas3|-generateswd] [-pcode] <infile> <outfile>
+ 44) -enabledebugging [-injectas3|-generateswd] [-pcode] <infile> <outfile>
   ...Enables debugging for <infile> and saves result to <outfile>
   ...-injectas3 (optional) causes debugfile and debugline instructions to be injected into the code to match decompiled/pcode source.
   ...-generateswd (optional) parameter creates SWD file needed for AS1/2 debugging. for <outfile.swf>, <outfile.swd> is generated
   ...-pcode (optional) parameter specified after -injectas3 or -generateswd causes lines to be handled as lines in P-code => All P-code lines are injected, etc.
   ...WARNING: Injected/SWD script filenames may be different than from standard compiler
- 43) -custom <customparameter1> [<customparameter2>]...
+ 45) -custom <customparameter1> [<customparameter2>]...
   ...Forwards all parameters after the -custom parameter to the plugins
- 44) -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
+ 46) -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
   ...Generate documentation
   ...-type <type> Selects documentation type
   ...<type> can be currently only: as3.pcode.instructions for list of ActionScript3 AVM2 instructions
@@ -191,14 +195,14 @@
   ...-locale <locale> (optional) Override default locale
   ...<locale> is localization identifier, en for english for example
   ...<format> is currently only html
- 45) -getInstanceMetadata -instance <instanceName> [-outputFormat <outputFormat>] [-key <key> ] [-datafile <datafile>] <swffile>
+ 47) -getInstanceMetadata -instance <instanceName> [-outputFormat <outputFormat>] [-key <key> ] [-datafile <datafile>] <swffile>
   ...reads instance metadata
   ...-instance <instanceName>: name of instance to fetch metadata from
   ...-outputFormat <outputFormat> (optional): format of output - one of: jslike|raw. Default is jslike.
   ...- key <key> (optional): name of subkey to display. When present, only value from subkey <key> is shown, whole object value otherwise.
   ...-datafile <datafile> (optional): File to write the data to. If ommited, stdout is used.
   ...<swffile>: SWF file to read metadata from
- 46) -setInstanceMetadata -instance <instanceName>  [-inputFormat <inputFormat>] [-key <key> ] [-value <value> | -datafile <datafile>] [-outfile <outFile>] <swffile>
+ 48) -setInstanceMetadata -instance <instanceName>  [-inputFormat <inputFormat>] [-key <key> ] [-value <value> | -datafile <datafile>] [-outfile <outFile>] <swffile>
   ...adds metadata to instance
   ...-instance <instanceName>: name of instance to replace data in
   ...-inputFormat <inputFormat>: format of input data - one of: jslike|raw. Default is jslike.
@@ -209,32 +213,32 @@
   ...If no -value or -infile parameter present, the value to set is taken from stdin.
   ...-outfile <outfile> (optional): Where to save resulting file. If ommited, original SWF file is overwritten.
   ...<swffile>: SWF file to search instance in
- 47) -removeInstanceMetadata -instance <instanceName> [-key <key> ] [-outfile <outFile>] <swffile>
+ 49) -removeInstanceMetadata -instance <instanceName> [-key <key> ] [-outfile <outFile>] <swffile>
   ...removes metadata from instance
   ...-instance <instanceName>: name of instance to remove data from
   ...- key <key> (optional): name of subkey to remove. When present, only the value from subkey <key> of the AMF object is removed.
             Otherwise all metadata are removed from the instance.
   ...-outfile <outfile> (optional): Where to save resulting file. If ommited, original SWF file is overwritten.
   ...<swffile>: SWF file to search instance in
- 48) -linkReport [-outfile <outfile>] <swffile>
+ 50) -linkReport [-outfile <outfile>] <swffile>
   ...generates linker report for the swffile
   ...-outfile <outfile> (optional): Saves XML report to <outfile>. When ommited, the report is printed to stdout.
   ...<swffile>: SWF file to search instance in
- 49) -swf2swc <outfile> <swffile>
+ 51) -swf2swc <outfile> <swffile>
   ...generates SWC file from SWF
   ...<outfile>: Where to save SWC file
   ...<swffile>: Input SWF file
- 50) -abcmerge <outfile> <swffile>
+ 52) -abcmerge <outfile> <swffile>
   ...merge all ABC tags in SWF file to one
   ...<outfile>: Where to save merged file
   ...<swffile>: Input SWF file
- 51) -swf2exe <exportMode> <outfile> <swffile>
+ 53) -swf2exe <exportMode> <outfile> <swffile>
  ...export SWF to executable file
  ...<exportMode>: wrapper|projector_win||projector_mac|projector_linux
- 52) -charset <charsetName>
+ 54) -charset <charsetName>
  ...sets desired character set for reading/writing SWF files with SWF version <= 5
    (use in combination with other commands)
- 53) -air
+ 55) -air
  ...use AIR (airglobal.swc) for AS3 compilation instead of playerglobal.swc
    (use in combination with other commands)
 
