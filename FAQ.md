@@ -33,7 +33,7 @@ which is really bad.
 I also do not want to have two separate issue tracking systems - with two issue numberings.
 
 ## Is there a documentation for FFDec library?
-Actually, there is some info on [Library](Library) page.
+There is some info in the [README.md](https://github.com/jindrapetrik/jpexs-decompiler/tree/master/libsrc/ffdec_lib#readme) file.
 
 ## Can you export to FLA format CS4 or lower, Flash 8, etc. ?
 No, not easily. FLA files before CS5 are binary files without any documentation released so we cannot easily generate such files.
