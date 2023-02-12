@@ -11,10 +11,10 @@ Direct editation of AS is experimental - it might damage your SWF file.
 You can try to report such kind of error to our issue tracker, always attach your SWF file. Then we can take a look.
 
 ## Can you implement new feature for me?
-Try asking in the issue tracker. Decompiler is opensource, you can also implement feature yourself.
+Try asking in the [issue tracker]. Decompiler is opensource, you can also implement feature yourself.
 
 ## Do you fix bugs?
-I try to fix them. Please use issue tracker to report them.
+I try to fix them. Please use the [issue tracker] to report them.
 
 ## Why don't you use GitHub issues section - why custom issue tracker?
 Our custom issue tracker is not the best site ever made, but besides Github issues, it provides us with some special advantages,
@@ -40,6 +40,36 @@ No, not easily. FLA files before CS5 are binary files without any documentation 
 FLA files CS5 or newer are based on XML, so easy to read and understand and thus generate.
 Only way to get pass this is reverse engineer old FLA format by generating these FLA files in some Flash generator and study the binary content,
 but it is hard, because noone knows meaning of every bytes. Commercial decompilers like Sothink or Trillix probably have a partnership with Adobe which gives them the specs for bunch of money. (speculation, I don't know where they got it)
+
+## ActionScript view gives me StackOverFlowError, even if I increase limits in settings, what can I do?
+This can be caused by obfuscation. You can try enabling `Automatic deobfuscation` in settings. If it does not help then see following:
+Some large scripts require larger nesting than java supports in its default settings.
+These default settings can be overriden.
+In FFDec, you can enable larger stack size by modifying file `ffdec.bat` (Windows) or `ffdec.sh` (Linux) and then starting the decompiler with these files. (Instead of for example `ffdec.exe` on Windows)
+
+In `ffdec.bat`, modify lines
+```bat
+set MEMORY=1024m
+```
+to a larger value, for example
+```bat
+set MEMORY=2048m
+```
+**You need a 64bit java and OS to set larger value than 1024m**
+
+In the same file, modify line
+```bat
+rem set STACK_SIZE=32m
+```
+to
+```bat
+set STACK_SIZE=32m
+```
+This will increase the default stack size.
+You can then try starting FFDec with `ffdec.bat`.
+You can experiment with STACK_SIZE value.
+
+On Linux or MacOS, these settings are similar, but in the file `ffdec.sh` instead.
 
 ## What's that thing with § character in scripts?
 A) Variable identifiers which have invalid characters in their name are displayed in the form `§name§` (for example `§s-r/rg§` ).
@@ -78,3 +108,5 @@ Default limit is 20 consequent characters - all above will be shortened with the
 The limit can be raised in Advanced settings / Limits.
 
 This is the way to safely display and edit long obfuscated identifiers consisting of same characters.
+
+[issue tracker]: https://www.free-decompiler.com/flash/issues/
