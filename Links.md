@@ -1,3 +1,7 @@
+## FFDec sites
+* [Flash decompiler blog](https://blog.free-decompiler.com/) - interesting info about SWF format
+* [@JPEXS_FFDec twitter](https://twitter.com/JPEXS_FFDec) - not so often updated social media
+
 ## FFDec reviews/tutorials
 * JPEXS Free Flash Decompiler - a first look (version 4.1.1) - [Software Informer on Vimeo](https://vimeo.com/121973774)
 * [I love free software](http://www.ilovefreesoftware.com/09/programming/flash-decompiler-export-images-fonts-shapes-swf-file.html) - Version 2.1.0u1
