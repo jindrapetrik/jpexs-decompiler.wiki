@@ -9,6 +9,5 @@
   * [Commandline arguments](Commandline-arguments)
 * [Key shortcuts](Key-shortcuts)
 * [FFDec Library](Library)
-* [Obfuscators comparison](Obfuscators)
 * [Frequently Asked Questions](FAQ)
 * [Links](Links)
