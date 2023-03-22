@@ -1,5 +1,5 @@
 ## FFDec sites
-* [Flash decompiler blog](https://blog.free-decompiler.com/) - interesting info about SWF format
+* [Flash decompiler blog](https://blog.free-decompiler.com/) - interesting info about SWF file format and FFDec news
 * [@JPEXS_FFDec twitter](https://twitter.com/JPEXS_FFDec) - not so often updated social media
 
 ## FFDec reviews/tutorials
