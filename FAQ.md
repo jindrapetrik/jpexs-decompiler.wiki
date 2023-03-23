@@ -92,6 +92,7 @@ B) Also, there exist few special instructions/functions with prefix §§:
 - `object.§§slot[index]` - unresolved slot index on object in AS3 (**not compilable**)
 - `§§newclass(name,baseType)` - newclass AS3 instruction (**not compilable**)
 - `§§method(index)` - newfunction AS3 instruction which was detected as recursive (**not compilable**)
+- `§§namespace("url")` - unresolved custom namespace on traits
 
 
 These functions usually pop out when you try to decompile some obfuscated / unstructured code.
