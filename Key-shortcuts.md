@@ -17,6 +17,14 @@
 # Hex dump
 - `Ctrl + G` - Go to address
 
+# Flash item preview
+- `Alt + click to character on stage` - Navigate to characters PlaceObject
+
+# Shape/Morphshape point editor
+- `Ctrl + line click` - Add point to the line (split line)
+- `DEL` - remove selected point (must be non-stylechanging point)
+- `Shift + point click` - Add/remove point to the selection
+
 # Text editors (Also scripts)
 - `Ctrl + C` - Copy
 - `Ctrl + X` - Cut
