@@ -43,3 +43,13 @@
 - `Ctrl + U` - Find usages
 - `Ctrl + B` - Find declaration
 - `Ctrl + click` - Go to declaration
+
+# Launching
+- `F6` - Run
+- `Ctrl + F5` - Debug
+
+# Debugging
+- `F5` - Continue
+- `F8` - Step over
+- `F7` - Step into
+- `Ctrl + F7` - Step out
