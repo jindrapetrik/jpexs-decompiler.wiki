@@ -35,6 +35,8 @@
 - `Ctrl + F` - Quick find
 - `Ctrl + H` - Find and replace
 - `Ctrl + G` - Go to line
+- `Ctrl + E` - Delete lines
+- `Shift + Ctrl + up/down` - Duplicate lines
 - `Ctrl + open bracket` - Jump to pair
 
 # ActionScript 3 viewer
