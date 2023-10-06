@@ -10,4 +10,5 @@
 * [Key shortcuts](Key-shortcuts)
 * [FFDec Library](Library)
 * [Frequently Asked Questions](FAQ)
+* [Known problems](Known problems)
 * [Links](Links)
