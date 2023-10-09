@@ -21,10 +21,13 @@ The parts you can view:
    * integer values (int)
    * unsigned integer values (uint)
    * double values (dbl)
+   * decimal values (dc) - in case ABC supports it
+   * float values (fl) - in case ABC supports it
+   * float4 values (fl4) - in case ABC supports it
    * strings (str)
    * namespaces (ns)
    * namespace sets (nss)
-   * multinames (mn)
+   * multinames (mn)   
  * Method infos (mi)
  * Metadata infos (md)
  * Instance infos (ii)
