@@ -7,6 +7,7 @@ or from context menu of AS3 scripts.
 
 The ABC explorer window looks like this:
 <img src="images/features/abcexplorer.png" alt="ABC Explorer - script info tab" />
+
 multinames tab:
 <img src="images/features/abcexplorer-multinames.png" alt="ABC Explorer - constantpool / multinames tab" />
 
