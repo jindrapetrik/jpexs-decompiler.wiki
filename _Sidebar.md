@@ -6,6 +6,7 @@
   * [Supported languages](Supported-languages)
   * [Proxy Tool](Feature.Proxy)
   * [Search memory Tool](Feature.Search-memory)
+  * [ABC Explorer](Feature.ABC-explorer)
   * [Commandline arguments](Commandline-arguments)
 * [Key shortcuts](Key-shortcuts)
 * [FFDec Library](Library)
