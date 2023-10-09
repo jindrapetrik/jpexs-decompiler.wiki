@@ -112,10 +112,11 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * **Buttons** (`DefineButton1-2` tags)
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
 * **Images** (`DefineBits`, `JPEGTables`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2` tags)
-* **Fonts** (`DefineFont1-3` tags)
+* **Fonts** (`DefineFont1-3` tags, `DefineFont4` tag)
 * **Video** (`DefineVideoStream`, `VideoFrame` tags)
 * **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
 * **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton`, `SymbolClass`, `ExportAssets` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
+* **BinaryData** (`DefineBinaryData` tag)
 * **Frames** (`ShowFrame`, `PlaceObject1-3` tags, `PlaceObject4` including AMF3 instance metadata, `RemoveObject1-2`)
   * no tween detection
   * Detecting scripts on AS3 timeline
