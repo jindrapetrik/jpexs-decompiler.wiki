@@ -10,6 +10,7 @@ The ABC explorer window looks like this:
 
 
 multinames tab:
+
 <img src="images/features/abcexplorer-multinames.png" alt="ABC Explorer - constantpool / multinames tab" />
 
 From the dropdown lis on the top, you can select DoABC tag from current SWF and then 
