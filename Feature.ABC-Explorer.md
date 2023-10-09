@@ -6,3 +6,5 @@ or from context menu of AS3 scripts. You can select ABC tag from current SWF and
 
 You can use right click context menu to copy title, value or whole row to clipboard.
 Also "Show in main window" action is available for various items.
+
+<img src="images/features/abcexplorer-access.png" alt="ABC Explorer" />
