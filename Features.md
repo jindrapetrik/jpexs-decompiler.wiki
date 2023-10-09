@@ -83,6 +83,8 @@
   * JPEG, PNG, BMP
 * **Fonts** (`DefineFont1-3`, `DefineCompactedFont` tags)
   * TrueType (TTF), Web font (WOFF)
+* **CFF Fonts** (`DefineFont4` tag)
+  * raw CFF export
 * **Video** (`DefineVideoStream`, `VideoFrame` tags)
   * FLV format without audio
 * **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
@@ -92,6 +94,7 @@
   * ActionScript, P-code, P-code with hex, hex, P-code GraphViz, Hex, Constants, ActionScript method stubs
   * optional all to single file export
   * Export to ABC file
+  * Export assets assigned to classes with use of `[Embed]` tag
 * **Frames**
   * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF
 * **SymbolClass/ExportAssets**
@@ -214,7 +217,8 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
   * Rename colliding identifiers (Obfuscators use same names for methods, only with different namespace)
 * Time line view
   * Display timeline of objects placed in the frames. See object location in the preview window.
-
+* [ABC Explorer](Feature.ABC-Explorer)
+  * Show ActionScript bytecode (AS3) internals
 ## Settings
 
 * Automatic deobfuscation
