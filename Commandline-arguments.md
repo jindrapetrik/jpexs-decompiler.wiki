@@ -177,23 +177,25 @@
  ...imports shapes to <infile> and saves the result to <outfile>
  42) -importImages <infile> <outfile> <imagesfolder>
  ...imports images to <infile> and saves the result to <outfile>
- 43) -importText <infile> <outfile> <textsfolder>
+ 43) -importSprites <infile> <outfile> <spritesfolder>
+ ...imports sprites to <infile> and saves the result to <outfile>
+ 44) -importText <infile> <outfile> <textsfolder>
  ...imports texts to <infile> and saves the result to <outfile>
- 44) -importScript <infile> <outfile> <scriptsfolder>
+ 45) -importScript <infile> <outfile> <scriptsfolder>
  ...imports scripts to <infile> and saves the result to <outfile>
- 45) -deobfuscate <level> <infile> <outfile>
+ 46) -deobfuscate <level> <infile> <outfile>
   ...Deobfuscates AS3 P-code in <infile> and saves result to <outfile>
   ...<level> can be one of: traps/2/max, deadcode/1
   ...WARNING: The deobfuscation result is still probably far enough to be openable by other decompilers.
- 46) -enabledebugging [-injectas3|-generateswd] [-pcode] <infile> <outfile>
+ 47) -enabledebugging [-injectas3|-generateswd] [-pcode] <infile> <outfile>
   ...Enables debugging for <infile> and saves result to <outfile>
   ...-injectas3 (optional) causes debugfile and debugline instructions to be injected into the code to match decompiled/pcode source.
   ...-generateswd (optional) parameter creates SWD file needed for AS1/2 debugging. for <outfile.swf>, <outfile.swd> is generated
   ...-pcode (optional) parameter specified after -injectas3 or -generateswd causes lines to be handled as lines in P-code => All P-code lines are injected, etc.
   ...WARNING: Injected/SWD script filenames may be different than from standard compiler
- 47) -custom <customparameter1> [<customparameter2>]...
+ 48) -custom <customparameter1> [<customparameter2>]...
   ...Forwards all parameters after the -custom parameter to the plugins
- 48) -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
+ 49) -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
   ...Generate documentation
   ...-type <type> Selects documentation type
   ...<type> can be currently only: as3.pcode.instructions for list of ActionScript3 AVM2 instructions
@@ -203,14 +205,14 @@
   ...-locale <locale> (optional) Override default locale
   ...<locale> is localization identifier, en for english for example
   ...<format> is currently only html
- 49) -getInstanceMetadata -instance <instanceName> [-outputFormat <outputFormat>] [-key <key> ] [-datafile <datafile>] <swffile>
+ 50) -getInstanceMetadata -instance <instanceName> [-outputFormat <outputFormat>] [-key <key> ] [-datafile <datafile>] <swffile>
   ...reads instance metadata
   ...-instance <instanceName>: name of instance to fetch metadata from
   ...-outputFormat <outputFormat> (optional): format of output - one of: jslike|raw. Default is jslike.
   ...- key <key> (optional): name of subkey to display. When present, only value from subkey <key> is shown, whole object value otherwise.
   ...-datafile <datafile> (optional): File to write the data to. If ommited, stdout is used.
   ...<swffile>: SWF file to read metadata from
- 50) -setInstanceMetadata -instance <instanceName>  [-inputFormat <inputFormat>] [-key <key> ] [-value <value> | -datafile <datafile>] [-outfile <outFile>] <swffile>
+ 51) -setInstanceMetadata -instance <instanceName>  [-inputFormat <inputFormat>] [-key <key> ] [-value <value> | -datafile <datafile>] [-outfile <outFile>] <swffile>
   ...adds metadata to instance
   ...-instance <instanceName>: name of instance to replace data in
   ...-inputFormat <inputFormat>: format of input data - one of: jslike|raw. Default is jslike.
@@ -221,34 +223,44 @@
   ...If no -value or -infile parameter present, the value to set is taken from stdin.
   ...-outfile <outfile> (optional): Where to save resulting file. If ommited, original SWF file is overwritten.
   ...<swffile>: SWF file to search instance in
- 51) -removeInstanceMetadata -instance <instanceName> [-key <key> ] [-outfile <outFile>] <swffile>
+ 52) -removeInstanceMetadata -instance <instanceName> [-key <key> ] [-outfile <outFile>] <swffile>
   ...removes metadata from instance
   ...-instance <instanceName>: name of instance to remove data from
   ...- key <key> (optional): name of subkey to remove. When present, only the value from subkey <key> of the AMF object is removed.
             Otherwise all metadata are removed from the instance.
   ...-outfile <outfile> (optional): Where to save resulting file. If ommited, original SWF file is overwritten.
   ...<swffile>: SWF file to search instance in
- 52) -linkReport [-outfile <outfile>] <swffile>
+ 53) -linkReport [-outfile <outfile>] <swffile>
   ...generates linker report for the swffile
   ...-outfile <outfile> (optional): Saves XML report to <outfile>. When ommited, the report is printed to stdout.
   ...<swffile>: SWF file to search instance in
- 53) -swf2swc <outfile> <swffile>
+ 54) -swf2swc <outfile> <swffile>
   ...generates SWC file from SWF
   ...<outfile>: Where to save SWC file
   ...<swffile>: Input SWF file
- 54) -abcmerge <outfile> <swffile>
+ 55) -abcmerge <outfile> <swffile>
   ...merge all ABC tags in SWF file to one
   ...<outfile>: Where to save merged file
   ...<swffile>: Input SWF file
- 55) -swf2exe <exportMode> <outfile> <swffile>
+ 56) -swf2exe <exportMode> <outfile> <swffile>
  ...export SWF to executable file
  ...<exportMode>: wrapper|projector_win||projector_mac|projector_linux
- 56) -charset <charsetName>
+ 57) -charset <charsetName>
  ...sets desired character set for reading/writing SWF files with SWF version <= 5
    (use in combination with other commands)
- 57) -air
+ 58) -air
  ...use AIR (airglobal.swc) for AS3 compilation instead of playerglobal.swc
    (use in combination with other commands)
+ 59) -header -set <key> <value> [-set <key2> <value2> ...] <swffile> [<outfile>]
+ ...prints header or sets SWF header values (with -set arguments) in <swffile> and saves it to <outfile>
+   Available keys: version
+                   gfx (true/false)
+                   displayrect ([x1,y1,x2,y2])
+                   width
+                   height
+                   framecount
+                   framerate
+   For width, height and displayrect subvalues you can use suffix px for pixel values. Otherwise its twips.
 
 Examples:
 java -jar ffdec.jar myfile.swf
@@ -278,6 +290,10 @@ java -jar ffdec.jar -setInstanceMetadata -instance myobj -key my -inputFormat ra
 java -jar ffdec.jar -removeInstanceMetadata -instance myobj -key mykey -outfile result.swf myfile.swf
 java -jar ffdec.jar -removeInstanceMetadata -instance myobj myfile.swf
 java -jar ffdec.jar -swf2exe wrapper result.exe myfile.swf
+java -jar ffdec.jar -header myfile.swf
+java -jar ffdec.jar -header -set version 10 -set width 800px -set framerate 23.5 myfile.swf outfile.swf
+java -jar ffdec.jar -header -set displayrect [0,0,800px,600px] myfile.swf outfile.swf
+java -jar ffdec.jar -header -set gfx true myfile.swf outfile.swf
 
 Instead of "java -jar ffdec.jar" you can use ffdec.bat on Windows, ffdec.sh on Linux/MacOs
 You can use special value "/dev/stdin" for input files to read data from standard input (even on Windows)
