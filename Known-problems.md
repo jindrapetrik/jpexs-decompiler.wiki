@@ -1,5 +1,4 @@
 This is list of well known problems which FFDec has and it's hard to fix.
-* **AS2 decompilation does not detect uninitialized class fields** (#223) - you need to insert them manually
 * **FLA export - some shapes may have missing fills** (#503, #1011, #1257, #1902, #1903, #2048)
 * **FLA export - morphshapes (shape tween) can be exported incorrectly** (#2031)
 * **Problems with secondary monitor** (#1220, #1306, #1768, #1823)
