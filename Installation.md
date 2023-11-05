@@ -8,6 +8,15 @@
 - it depends on Java 8 or later from Oracle or OpenJDK (see below)
 - to run application, start `ffdec.sh`
 
+## Linux using Flatpak
+To install run:
+```
+flatpak install com.jpexs.decompiler.flash
+```
+To run:
+```
+flatpak run com.jpexs.decompiler.flash
+```
 ## other Linux
 - ensure you have Java 8 or later installed (Both OpenJDK and Oracle should work)
 - download **ZIP version**
@@ -37,6 +46,12 @@ Java 8 or later is required.
 
 ## Linux debian based
 - uninstall deb package as you usually do - `sudo dpkg -r ffdec` should probably do the trick.
+
+## Linux using Flatpak
+Run following command:
+```
+flatpak uninstall com.jpexs.decompiler.flash
+```
 
 ## others installed from ZIP
 - just delete FFDec directory/app
