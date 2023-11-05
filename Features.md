@@ -73,6 +73,7 @@
   * SVG (limited), PNG, HTML 5 Canvas, BMP, SWF
 * **MorphShapes** (`DefineMorphShape1-2` tags)
   * SVG (limited), HTML 5 Canvas, SWF
+  * start+end: SVG (limited), PNG, BMP
 * **Sprites** (`DefineSprite` tag)
   * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF, SWF
 * **Buttons** (`DefinButton1-2` tags)
@@ -135,6 +136,7 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Add watch
 * Display call stack
 * Special P-code debugging - step P-code lines
+* Show call stack and use double click to switch stack frames
 * Both AS1/2 and AS3 support
 * Works on SWFs without debugging enabled too
   * debug info is injected automatically
@@ -148,30 +150,44 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * **Shapes** (`DefineShape1-4` tags)
   * replacing with image
   * import SVG file
+  * editing shape points
+  * transforming
+* **MorphShapes** (`DefineMorphShape1-2` tags)
+  * importing start/end SVG file
+  * replacing with previously exported animated SVG file
+  * editing shape points
+  * transforming
+* **Sprites** (`DefineSprite` tag)
+  * importing GIF file
+  * transforming
+* **Buttons** (`DefineButton1-2` tags)
+  * transforming
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
   * Editing texts and parameters (+align,move left/right buttons, optional autosave editor mode)
 * **Images** (`DefineBits`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2`, `DefineExternalImage1-2`, `DefineSubImage` tags)
   * replacing (Note: `DefineBits` is replaced with `DefineBitsJPEG2`)
 * **Fonts** (`DefineFont1-3`, `DefineCompactedFont`, `DefineFontInfo1-2`)
   * adding new characters, replace existing characters, changing bold/italic/ascent/descent/leading/name attributes
-  * Selecting import Font Face
-  * Importing from TTF file
+  * selecting import Font Face
+  * importing from TTF file
 * **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
   * replacing with WAV or MP3
 * **BinaryData** (`DefineBinaryData` tag)
   * replacing
 * **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction` tags. `DefineButton`, `BUTTONCONDACTION`, `CLIPACTIONRECORD` actions)
 * **Frames** (`PlaceObject1-4`)
-  * FreeTransform tool for editing place matrix
+  * transforming placed objects
 * **Metadata tag**
 * **Other tags**
-  * Editing parameters via tree editor
+  * editing parameters via tree editor
 * Adding new tags and frames
+* Create tags from files
 * Editing instance metadata (AMF3) in `PlaceObject4` tag
 * SWF header
   * Changing width/height of SWF, SWF version or framerate
   * Changing compression type
-* Bulk import texts, scripts, images, shapes
+  * Changing framecount (does not apply to real number of `ShowFrame` tags)
+* Bulk import texts, scripts, images, shapes, movies, sounds
 
 ## Editing ActionScript
 <img align="right" src="images/features/editas.png" alt="Editing ActionScript" width="400" />
@@ -269,5 +285,5 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * Enable debugging on SWF file - inject line/file information (commandline)
 * [Commandline arguments](Commandline-arguments) support
 * Enable/disable subsprite animation
-
+* Hilighting shape records and edge info display
 
