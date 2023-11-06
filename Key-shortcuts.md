@@ -38,6 +38,8 @@
 - `Ctrl + E` - Delete lines
 - `Shift + Ctrl + up/down` - Duplicate lines
 - `Ctrl + open bracket` - Jump to pair
+- `Tab` - Indent
+- `Shift + Tab` - Unindent
 
 # ActionScript 3 viewer
 - `Ctrl + U` - Find usages
