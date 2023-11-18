@@ -6,8 +6,8 @@ with SWF standard - it needs to start with FWS, CWS or ZWS bytes. If you are 100
 decryption/unpacking routine first. Go where you got the file and search for an unpacking routine (loader), maybe you find something. FFDec cannot help you with this since decryption
 routine can be literally anything.
 
-## When running FFDec.exe on Windows, nothing happens after the splashscreen, why?
-Please try running the app from commandline using `ffdec.bat` file or `java -jar ffdec.jar` and then report any errors that it prints out to the [issue tracker].
+## When running FFDec.exe on Windows on my machine, nothing happens after the splashscreen, why?
+That's surely a bug. Please try running the app from commandline using `ffdec.bat` file or `java -jar ffdec.jar` and then report any errors that it prints out to the [issue tracker].
 
 ## Direct editation of ActionScript gives me an error, what can I do?
 Direct editation of AS is experimental - it might damage your SWF file. 
