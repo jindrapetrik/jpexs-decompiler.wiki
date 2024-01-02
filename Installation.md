@@ -3,6 +3,12 @@
 - download **EXE installer** and follow instructions
 - you need Java 8 or later to run the app (see below)
 
+## Windows using winget
+To install run:
+```
+winget install JPEXS.FFDec
+```
+
 ## Linux debian based
 - download and install **DEB package**
 - it depends on Java 8 or later from Oracle or OpenJDK (see below)
@@ -43,6 +49,12 @@ Java 8 or later is required.
 # How to uninstall
 ## Windows
 - go to startmenu and from the `JPEXS Free Flash Decompiler` group, click on `Uninstall JPEXS Free Flash Decompiler` icon and follow directions.
+
+## Windows using winget
+Run following command:
+```
+winget uninstall JPEXS.FFDec
+```
 
 ## Linux debian based
 - uninstall deb package as you usually do - `sudo dpkg -r ffdec` should probably do the trick.
