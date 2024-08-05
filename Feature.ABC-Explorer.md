@@ -42,3 +42,7 @@ You can use right click context menu to copy title, value or whole row to clipbo
 Also "Show in main window" action is available for various items which will navigate you to the item on ActionScript tab in the FFDec window.
 
 <img src="images/features/abcexplorer-cmenu.png" alt="Context menu" />
+
+Since FFDec version 21, there is new button at upper right corner to Clean ABC.
+ABC cleaning means removing all items which are not referenced by any script.
+The button is enabled only when there is at least one such nonreferenced item.
