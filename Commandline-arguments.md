@@ -414,11 +414,6 @@ Pre-options:
     Ignores SWF background color when exporting frames
     and thus make background transparent.
 
-
-Examples:
-Sorry, no example found for command all,
-Let us know in issue tracker when you need it.
-
 You can use special value "/dev/stdin" for input files to read data 
 from standard input (even on Windows)
 ```
