@@ -46,6 +46,9 @@
 - `Ctrl + B` - Find declaration
 - `Ctrl + click` - Go to declaration
 
+# ABC explorer
+- `Ctrl + G` - Go to path
+
 # Launching
 - `F6` - Run
 - `Ctrl + F5` - Debug
