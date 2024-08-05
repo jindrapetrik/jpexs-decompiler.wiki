@@ -1,4 +1,4 @@
-EDIT: This feature was **REMOVED **as of version 21.0.0. Main reason was lack of HTTPs support. Today internet is full of HTTPs and thus proxy without it is pretty useless.
+EDIT: This feature was **REMOVED** as of version 21.0.0. Main reason was lack of HTTPs support. Today internet is full of HTTPs and thus proxy without it is pretty useless.
 
 FFDec comes with built-in proxy server. With the proxy, you can catch SWF files while surfing the web in your webbrowser. These SWF files can then be edited inplace and served again via the proxy. 
 
