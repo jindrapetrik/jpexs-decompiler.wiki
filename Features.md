@@ -30,10 +30,11 @@
 * Reload button for reading file again
 * List of recently opened files
 * Opening binary files to search SWFs inside them
-* SWF files hidden in DefineBinaryData tags can be opened too (no decryption support)
+* SWF files hidden in DefineBinaryData tags can be opened (decryption support for Mochicrypt and Harman AIR)
 * Open other SWF files loaded during playback - can bypass many loaders
 * Open ActionScript byte code files (*.ABC)
 * Create new SWF files
+* Harman AIR encrypted SWFs support
 
 ## Displaying SWF objects
 <img align="right" src="images/features/display.png" alt="SWF Display screenshot (MorphShape)" width="250" />
@@ -55,6 +56,7 @@
 * **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript source, P-code, Hex, Constant pool, Control Flow Graph, Display file offset (AS2)
 * **Frames** (`ShowFrame`, `PlaceObject1-4` tags, `RemoveObject1-2`)
+* **Scenes** (`DefineSceneAndFrameLabelDataTag` tag)
 * Whole SWF preview
 * Hexadecimal dump view of all tags / SWF nodes
   * color hilighting
@@ -105,7 +107,8 @@
 ## Exporting to FLA format
 <img align="right" src="images/features/exportfla.png" alt="Export menu"/>
 
-Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed XFL)
+Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed XFL).
+Also Flash CS 4, CS 3, Flash 8, MX 2004, MX, Flash 5 document formats (binary).
 * **Shapes** (`DefineShape1-4` tags)
 * **MorphShapes** (`DefineMorphShape1-2` tags)
   * shape tweens
@@ -121,7 +124,14 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * **Frames** (`ShowFrame`, `PlaceObject1-3` tags, `PlaceObject4` including AMF3 instance metadata, `RemoveObject1-2`)
   * no tween detection
   * Detecting scripts on AS3 timeline
-* Background color (`SetBackgroundColor` tag)
+* **Background color** (`SetBackgroundColor` tag)
+* **Scenes** (`DefineSceneAndFrameLabelDataTag` tag)
+
+## Exporting to ActionScript projects
+SWF files with AS3 content without items placed on main timeline.
+* FlashDevelop project
+* IntelliJ IDEA project
+* VS Code project
 
 ## ActionScript Debugger
 <img align="right" src="images/features/debugger.png" alt="Debugger" width="250"/>
@@ -286,4 +296,3 @@ Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed 
 * [Commandline arguments](Commandline-arguments) support
 * Enable/disable subsprite animation
 * Hilighting shape records and edge info display
-
