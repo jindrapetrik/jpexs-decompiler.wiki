@@ -38,12 +38,6 @@ I also do not want to have two separate issue tracking systems - with two issue 
 ## Is there a documentation for FFDec library?
 There is some info in the [README.md](https://github.com/jindrapetrik/jpexs-decompiler/tree/master/libsrc/ffdec_lib#readme) file.
 
-## Can you export to FLA format CS4 or lower, Flash 8, etc. ?
-No, not easily. FLA files before CS5 are binary files without any documentation released so we cannot easily generate such files.
-FLA files CS5 or newer are based on XML, so easy to read and understand and thus generate.
-Only way to get pass this is reverse engineer old FLA format by generating these FLA files in some Flash generator and study the binary content,
-but it is hard, because noone knows meaning of every bytes. Commercial decompilers like Sothink or Trillix probably have a partnership with Adobe which gives them the specs for bunch of money. (speculation, I don't know where they got it)
-
 ## ActionScript view gives me StackOverFlowError, even if I increase limits in settings, what can I do?
 This can be caused by obfuscation. You can try enabling `Automatic deobfuscation` in settings. If it does not help then see following:
 Some large scripts require larger nesting than java supports in its default settings.
