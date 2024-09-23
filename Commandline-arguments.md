@@ -1,5 +1,5 @@
 ```
-JPEXS Free Flash Decompiler v.21.0.0
+JPEXS Free Flash Decompiler v.21.1.0
 -----------------------------------
 Usage: <executable> [PRE-OPTIONS] [COMMAND]
 
@@ -18,10 +18,13 @@ alias /?
     If parameter is ommited, then main help for the app is shown.
     If -all parameter passed, help for all commands is printed.
 
+<infile> [<infile2> <infile3> ...]
+    Open SWF file(s) with the decompiler GUI.
+
 -proxy [-P<port>]
     Auto start proxy in the tray.
     Start proxy in the system tray.
-    Optional parameter -P specifies port for proxy. Defaults to 55555.
+    Optional parameter -P specifies port for proxy. Defaults to 55555. 
 
 -export <itemtypes> <outdirectory> <infile_or_directory>
     Export sources.
@@ -84,11 +87,11 @@ alias /?
     Convert the <infile> XML to <outfile> SWF file.
 
 -extract <infile> [-o <outpath>|<outfile>] [nocheck] \
-         [(all|biggest|smallest|first|last)]
+         [(all|biggest|smallest|first|last)]    
     Extract SWF files from ZIP or other binary files.
-    -o parameter should contain a file path
+    -o parameter should contain a file path 
         when "biggest" or "first" parameter is specified
-    -o parameter should contain a folder path
+    -o parameter should contain a folder path 
         when no extaction mode or "all" parameter is specified
 
 -memorySearch (<processName1>|<processId1>) (<processName2>|<processId2>)...
@@ -103,13 +106,25 @@ alias /?
     Convert FlashPaper SWF file <infile> to PDF <outfile>.
     Use -zoom parameter to specify image quality.
 
+-replace <infile> <outfile> (<characterId1>|<scriptName1>) <importDataFile1> \
+         [nofill] ([<format1>][<methodBodyIndex1>]) \
+         [(<characterId2>|<scriptName2>) <importDataFile2> \
+         [nofill] ([<format2>][<methodBodyIndex2>])]...
+    Replace data.
+    Replaces the data of the specified BinaryData, Image, Shape, Text,
+    Sound tag or Script.
+    nofill parameter can be specified only for shape replace.
+    <format> parameter can be specified for Image and Shape tags.
+    valid formats: lossless, lossless2, jpeg2, jpeg3, jpeg4.
+    <methodBodyIndexN> parameter should be specified if and only if the imported entity is an AS3 P-Code.
+    Use -1 as characterId to replace main timeline SoundStreamHead.
 -replace <infile> <outfile> <argsfile>
-    Replace data using argsfile.
+    Replace data using argsfile.     
     Same as -replace command, but the rest of arguments is read as lines from
     a text file <argsfile>
 
 -replaceAlpha <infile> <outfile> <imageId1> <importDataFile1> \
-              [<imageId2> <importDataFile2>]...
+              [<imageId2> <importDataFile2>]...    
     Replace the alpha channel of the specified JPEG3/4 tag.
 
 -replaceCharacter <infile> <outfile> <characterId1> <newCharacterId1> \
@@ -179,10 +194,10 @@ alias /?
     Enable debugging for <infile> and saves result to <outfile>.
     -injectas3 (optional) causes debugfile and debugline instructions
                to be injected into the code to match decompiled/pcode source.
-    -generateswd (optional) parameter creates SWD file needed for AS1/2
+    -generateswd (optional) parameter creates SWD file needed for AS1/2 
                debugging. For <outfile.swf>, <outfile.swd> is generated.
     -pcode (optional) parameter specified after -injectas3 or -generateswd
-                     causes lines to be handled as lines in P-code
+                     causes lines to be handled as lines in P-code 
                      => All P-code lines are injected, etc.
     WARNING: Injected/SWD script filenames may be different than from standard
              compiler.
@@ -190,9 +205,9 @@ alias /?
 -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
     Generate documentation.
     -type <type> Selects documentation type
-    <type> can be currently only: as3.pcode.instructions for list
+    <type> can be currently only: as3.pcode.instructions for list 
            of ActionScript3 AVM2 instructions
-    -out <outfile> (optional) If specified, output is written
+    -out <outfile> (optional) If specified, output is written 
                               to <outfile> instead of stdout
     -format <format> (optional, html is default) Selects output format
     <format> is currently only html
@@ -204,9 +219,9 @@ alias /?
                      [-key <key> ] [-datafile <datafile>] <swffile>
     Read instance metadata.
     -instance <instanceName>: name of instance to fetch metadata from
-    -outputFormat <outputFormat> (optional): format of output
+    -outputFormat <outputFormat> (optional): format of output 
                                             - jslike|raw. Default is jslike.
-    - key <key> (optional): name of subkey to display.
+    - key <key> (optional): name of subkey to display. 
                 When present, only value from subkey <key> is shown,
                 whole object value otherwise.
     -datafile <datafile> (optional): File to write the data to.
@@ -218,9 +233,9 @@ alias /?
                      [-outfile <outFile>] <swffile>
     Add metadata to instance.
     -instance <instanceName>: name of instance to replace data in
-    -inputFormat <inputFormat>: format of input data - jslike|raw.
+    -inputFormat <inputFormat>: format of input data - jslike|raw. 
                                 Default is jslike.
-    -key <key> (optional): name of subkey to use. When present, the value
+    -key <key> (optional): name of subkey to use. When present, the value 
                             is set as object property with the <key> name.
                             Otherwise the value is set directly to the
                             instance without any subkeys.
@@ -236,7 +251,7 @@ alias /?
                         [-outfile <outFile>] <swffile>
     Remove metadata from instance.
     -instance <instanceName>: name of instance to remove data from
-    -key <key> (optional): name of subkey to remove.
+    -key <key> (optional): name of subkey to remove. 
         When present, only the value from subkey <key> of
         the AMF object is removed.
         Otherwise all metadata are removed from the instance.
@@ -246,7 +261,7 @@ alias /?
 
 -linkReport [-outfile <outfile>] <swffile>
     Generate linker report for the swffile.
-    -outfile <outfile> (optional): Saves XML report to <outfile>.
+    -outfile <outfile> (optional): Saves XML report to <outfile>. 
                                   When ommited, the report is printed to stdout.
     <swffile>: SWF file to search instance in
 
@@ -283,7 +298,7 @@ alias /?
     For width, height and displayrect subvalues you can use suffix px for
     pixel values. Otherwise its twips.
 
--listconfigs 
+-listconfigs
     List all available configuration keys and current values.
     These keys can be used in -config pre-option.
 
@@ -335,13 +350,15 @@ Pre-options:
         font:woff - WOFF format for Fonts
         font4:cff - CFF format for DefineFont4
         fla:<flaversion> or xfl:<flaversion> - Specify FLA format version
-           - values for <flaversion>: cs5,cs5.5,cs6,cc
+    Values for <flaversion>: f5,mx,mx2004,f8,cs3,cs4,cs5,cs5.5,cs6,cc
     You can set multiple formats at once using comma (,)
     DO NOT PUT space between comma (,) and next value.
     The prefix with colon (:) is neccessary.
--cli 
+
+-cli
     Applies to: main
     Command line mode. Parse the SWFs without opening the GUI.
+
 -select <ranges>
     Applies to: -export
     Select frames/pages for export.
@@ -350,22 +367,25 @@ Pre-options:
                       2,3
                       2-5,7,9-
     DO NOT PUT space between comma (,) and next ramge.
+
 -selectid <ranges>
-    Applies to: -export
     Select characters for export by character id.
     <ranges> format is same as in -select
+
 -selectclass <classnames>
     Applies to: -export
     Select scripts to export by class name (AS 3 ONLY).
     <classnames> format:
         com.example.MyClass
         com.example.+   (all classes in package "com.example")
-        com.++,net.company.MyClass  (all classes in package "com" and all
+        com.++,net.company.MyClass  (all classes in package "com" and all 
                                     subpackages, class net.company.MyClass)
         DO NOT PUT space between comma (,) and next class.
--exportembed 
+
+-exportembed
     Applies to: -export
     Allow exporting embedded assets via [Embed tag].
+
 -config key=value[,key2=value2][,key3=value3...]
     Applies to: *
     Set configuration values.
@@ -374,46 +394,54 @@ Pre-options:
     If no other parameters passed, configuration is saved.
     Otherwise it is used only once.
     DO NOT PUT space between comma (,) and next value.
+
 -onerror (abort|retry <N>|ignore)
     Applies to: -export, -importScript
     Error handling mode.
     "abort" stops the exporting
     "retry" tries the exporting N times
     "ignore" ignores the current file
+
 -timeout <N>
     Applies to: -export
     Decompilation timeout for a single method in AS3 or single action in AS1/2
     in seconds.
+
 -exportTimeout <N>
     Applies to: -export
     Total export timeout in seconds.
+
 -exportFileTimeout <N>
     Applies to: -export
     Export timeout for a single AS3 class in seconds.
--stat 
+
+-stat
     Applies to: -export
     Show export performance statistics.
+
 -zoom <N>
     Applies to: -export, -flashpaper2pdf
     Apply zoom during export.
+
 -custom <customparameter1> [<customparameter2>]...
     Applies to: main
     Forward all parameters after the -custom parameter to the plugins.
+
 -charset <charsetName>
     Applies to: *
     Set desired character set for reading/writing SWF files with
     SWF version <= 5.
--air 
+
+-air
     Applies to: -replace, -importScript
     Use AIR ("airglobal.swc") for AS3 compilation instead of "playerglobal.swc".
--resamplewav 
+
+-resamplewav
     Applies to: -export
     Enables resampling exported WAV sound files to 44kHz.
--ignorebackground 
+
+-ignorebackground
     Applies to: -export
     Ignores SWF background color when exporting frames
     and thus make background transparent.
-
-You can use special value "/dev/stdin" for input files to read data 
-from standard input (even on Windows)
 ```
