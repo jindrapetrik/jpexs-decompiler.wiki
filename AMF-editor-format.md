@@ -139,9 +139,9 @@ FFDec editor:
 
 ## Reference
 If any complex object is serialized twice, the second time it is written as reference.
-These types can use references: Object, EcmaArray, Array, Date, XMLDocument, TypedObject.
-In FFDec editor, the first usage of the complex object is marked with "id" field,
-the reference then uses the same value in "referencedId" field.
+These types can use references: `Object`, `EcmaArray`, `Array`, `Date`, `XMLDocument`, `TypedObject`.
+In FFDec editor, the first usage of the complex object is marked with `"id"` field,
+the reference then uses the same value in `"referencedId"` field.
 
 ActionScript:
 ```actionscript3
