@@ -100,7 +100,7 @@ FFDec editor:
   "type": "Date",
   "value": "2024-12-03 23:16:56.005",
   "timezone": -60
-},
+}
 ```
 
 ## XML Document
@@ -111,7 +111,7 @@ FFDec editor:
 {
   "type": "XMLDocument",
   "value": "<ul><li>item</li></ul>"  
-},
+}
 ```
 
 ## Typed object
@@ -230,7 +230,7 @@ FFDec editor:
 {
   "type": "XMLDocument",
   "value": "<ul><li>item</li></ul>"  
-},
+}
 ```
 
 ## Date
@@ -241,7 +241,7 @@ FFDec editor:
 {
   "type": "Date",
   "value": "2024-12-03 23:16:56.005"
-},
+}
 ```
 
 ## Array
@@ -312,7 +312,7 @@ FFDec editor:
 {
   "type": "XML",
   "value": "<ul><li>item</li></ul>"  
-},
+}
 ```
 
 ## ByteArray
