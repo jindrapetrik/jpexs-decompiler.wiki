@@ -5,4 +5,4 @@ You can run it from Tools menu or as standalone from Start menu on Windows or so
 
 <img src="images/features/soleditor.png" alt="SOL Cookies editor window" />
 
-
+The editor uses [special syntax for AMF objects](AMF-editor-format), you should check it before editing.
