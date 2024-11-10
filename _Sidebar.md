@@ -7,6 +7,7 @@
   * [Proxy Tool](Feature.Proxy)
   * [Search memory Tool](Feature.Search-memory)
   * [ABC Explorer](Feature.ABC-Explorer)
+  * [SOL Cookies Editor](Feature.SOL-cookies-editor)
   * [Commandline arguments](Commandline-arguments)
 * [Key shortcuts](Key-shortcuts)
 * [FFDec Library](Library)
