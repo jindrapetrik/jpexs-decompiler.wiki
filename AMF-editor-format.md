@@ -333,3 +333,103 @@ FFDec editor:
 ```
 
 The data are written in "value" field in hexadecimal form.
+
+## Vector
+ActionScript 3:
+```actionscript3
+var value:Vector.<int> = new Vector.<int>();
+value.push(10);
+value.push(20);
+value.push(30);
+```
+
+FFDec editor:
+```json
+{
+  "type": "Vector",
+  "fixed": false,
+  "subtype": "int",
+  "values": [10, 20, 30]
+}
+```
+
+## Dictionary
+ActionScript 3:
+```actionscript3
+import flash.utils.Dictionary;
+
+var value:Dictionary = new Dictionary(false);
+var key1:Object = { id: 1 };
+var key2:Object = { id: 2 };
+
+value[key1] = "First";
+value[key2] = "Second";
+```
+
+FFDec editor:
+```json
+{
+    "type": "Dictionary",
+    "weakKeys": false,
+    "entries": {
+    {
+    "type": "Object",
+    "className": "",
+    "dynamic": true,
+    "sealedMembers": {
+    },
+    "dynamicMembers": {
+      "id": 2
+    }
+  } : "Second",
+  {
+    "type": "Object",
+    "className": "",
+    "dynamic": true,
+    "sealedMembers": {
+    },
+    "dynamicMembers": {
+      "id": 1
+  }
+  } : "First"
+  }
+}
+```
+## Reference
+If any object is serialized twice, the second time it is written as reference.
+These types can use references: `XMLDocument`, `Date`, `Array`, `Object`, `XML`, `ByteArray`, `Vector`, `Dictionary`.
+In FFDec editor, the first usage of the complex object is marked with `"id"` field,
+the reference then uses the same value in `"referencedId"` field.
+
+ActionScript:
+```actionscript3
+var myobj = {
+  "a": 5,
+  "b": "hello"
+};
+var value = {
+  "x1": myobj,
+  "x2": myobj
+};
+```
+
+```json
+{
+  "type": "Object",
+  "members": {
+    "x1": {
+      "type": "Object",
+      "id": "obj1",
+      "members": {
+        "a": 5,
+        "b": "hello"
+      }
+    },
+    "x2": {
+      "type": "Reference",
+      "referencedId": "obj1"
+    }
+}
+```
+
+References can be also circular.
