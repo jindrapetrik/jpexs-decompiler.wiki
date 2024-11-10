@@ -302,6 +302,8 @@ FFDec editor:
 }
 ```
 
+Without registering the alias using registerClassAlias, the `"className"` field will have value of empty string.
+
 ## XML
 ActionScript 3:
 ```actionscript3
