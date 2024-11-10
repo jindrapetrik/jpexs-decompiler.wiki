@@ -303,6 +303,7 @@ FFDec editor:
 ```
 
 ## XML
+ActionScript 3:
 ```actionscript3
 var value:XML = <ul><li>item</li></ul>;
 ```
@@ -316,7 +317,7 @@ FFDec editor:
 ```
 
 ## ByteArray
-ActionScript:
+ActionScript 3:
 ```actionscript3
 import flash.utils.ByteArray;
 var value:ByteArray = new ByteArray();
