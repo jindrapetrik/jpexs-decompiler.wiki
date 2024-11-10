@@ -232,6 +232,7 @@ SWF files with AS3 content without items placed on main timeline.
 * Search by all P-code files (AS1/2 only)
 * Go to Document class (AS3)
 * [Proxy](Feature.Proxy)
+  * **REMOVED** - this feature is no longer available
   * Configure your browser to use our proxy
   * Proxy sniffs http communication and searches for SWF files
   * Found SWF files can be edited in place and then served via proxy again
@@ -242,10 +243,10 @@ SWF files with AS3 content without items placed on main timeline.
   * Globally rename identifier
   * Rename invalid identifiers (Obfuscators often use wrong characters in identifiers)
   * Rename colliding identifiers (Obfuscators use same names for methods, only with different namespace)
-* Time line view
-  * Display timeline of objects placed in the frames. See object location in the preview window.
 * [ABC Explorer](Feature.ABC-Explorer)
   * Show ActionScript bytecode (AS3) internals
+* [SOL Cookies editor](Feature.SOL-cookies-editor)
+  * Editor for Flash Shared Objects - SOL cookies
 ## Settings
 
 * Automatic deobfuscation
@@ -280,6 +281,20 @@ SWF files with AS3 content without items placed on main timeline.
 * Allows moving tags with drag and drop
 
 <br clear="all">
+
+## Simple editor view
+<img align="right" src="images/features/simpleeditor.png" alt="Simple editor view" width="250" />
+
+View used to edit flash timeline. It resembles Flash Pro (or Animate).
+
+* Easily move objects on the stage – just click and drag
+* Select multiple objects via drawing a rectangle and edit them together
+* Double click movie clip to edit sub-items
+* Inspect timeline of each individual movie clip
+* Add new frames by right clicking on the desired depth.
+* Drag and drop new objects from library to stage
+* Edit instance properties (Not everything is editable yet)
+* Undo / redo feature
 
 ## Other
 
