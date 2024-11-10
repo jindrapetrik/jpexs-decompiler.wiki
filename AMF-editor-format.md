@@ -6,7 +6,7 @@ FFDec uses JSON format for editing, which contains some special structures for O
 ## Numbers
 Same style as in ActionScript:
 
-`1`, `2.5`, `6e7`
+`1`, `-2.5`, `6e7`
 
 ## Boolean
 Same style as in ActionScript:
@@ -56,21 +56,28 @@ FFDec editor:
 ```
 
 ## Ecma array type
-ActionScript: `[57, "hello", 21.5]`
+Ecma array contains part with numeric indices starting at zero - dense part, and then associative part.
+
+ActionScript:
+```actionscript3
+var value = [57, "hello", 21.5];
+value["name"] = "George";
+```
 
 FFDec editor:
 ```json
 {
   "type": "EcmaArray",
-  "members": {
+  "denseValues": {
     "0": 57,
     "1": "hello",
     "2": 21.5
+  },
+  "associativeValues": {
+    "name": "George"
   }
 }
 ```
-
-The array is always associative with string keys.
 
 ## Strict array
 ActionScript: ???
@@ -103,7 +110,7 @@ FFDec editor:
 ```json
 {
   "type": "XMLDocument",
-  "data": "<ul><li>item</li></ul>"  
+  "value": "<ul><li>item</li></ul>"  
 },
 ```
 
@@ -177,4 +184,152 @@ var value = {
 References can be also circular.
 
 # AMF3
-TODO...
+## Numbers
+Same style as in ActionScript:
+
+`1`, `-2.5`, `6e7`
+
+## Boolean
+Same style as in ActionScript:
+
+`true`, `false`
+
+## String
+Same style as in ActionScript:
+
+`"Hello world"` with escaping using `\` character like `"That is \"so\" interesting"`.
+
+`\r` for carriage return
+
+`\n` for new line
+
+`\\` for backslash
+
+`\t` for tab
+
+## Null
+Same style as in ActionScript:
+
+`null`
+
+## Undefined
+ActionScript: `undefined`
+
+FFDec editor:
+```json
+{
+  "type": "Undefined"
+}
+```
+
+## XML Document
+ActionScript: `new XMLDocument("<ul><li>item</li></ul>")`
+
+FFDec editor:
+```json
+{
+  "type": "XMLDocument",
+  "value": "<ul><li>item</li></ul>"  
+},
+```
+
+## Date
+ActionScript: `new Date(2024,12-1,3,23,16,56,5)`
+
+FFDec editor:
+```json
+{
+  "type": "Date",
+  "value": "2024-12-03 23:16:56.005"
+},
+```
+
+## Array
+Array contains part with numeric indices starting at zero - dense part, and then associative part.
+
+ActionScript:
+```actionscript3
+var value:Array = ["a", "b", "c"];
+value["akey"] = "hello";
+```
+
+FFDec editor:
+```json
+{
+  "type": "Array",
+  "denseValues": ["a", "b", "c"],
+  "associativeValues": {
+    "akey" : "hello"
+  }
+}
+```
+
+## Object
+ActionScript 3:
+```actionscript3
+package {
+  public dynamic class MyClass {
+    public var a:int;
+    public var b:int;
+  }
+}
+
+//...
+import flash.net.registerClassAlias;
+
+registerClassAlias("MyClassAlias", MyClass);
+
+var value:MyClass = new MyClass();
+value.a = 7;
+value.b = 29;
+
+value["c"] = "hello";
+```
+
+FFDec editor:
+```json
+{
+ "type": "Object",
+ "className": "MyClassAlias",
+ "dynamic": true,
+ "sealedMembers": {
+    "a": 7,
+    "b": 29
+  },
+  "dynamicMembers": {
+    "c": "hello"
+  }
+}
+```
+
+## XML
+```actionscript3
+var value:XML = <ul><li>item</li></ul>;
+```
+
+FFDec editor:
+```json
+{
+  "type": "XML",
+  "value": "<ul><li>item</li></ul>"  
+},
+```
+
+## ByteArray
+ActionScript:
+```actionscript3
+import flash.utils.ByteArray;
+var value:ByteArray = new ByteArray();
+value.writeByte(0x12);
+value.writeByte(0x34);
+value.writeByte(0xAB);
+```
+FFDec editor:
+```json
+{
+  "type": "ByteArray",
+  "value": "1234ab"
+}
+```
+
+The data are written in "value" field in hexadecimal form.
