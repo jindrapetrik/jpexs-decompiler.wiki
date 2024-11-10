@@ -283,7 +283,7 @@ SWF files with AS3 content without items placed on main timeline.
 <br clear="all">
 
 ## Simple editor view
-<img align="right" src="images/features/simpleeditor.png" alt="Simple editor view" width="250" />
+<img align="right" src="images/features/simpleeditor.png" alt="Simple editor view" width="300" />
 
 View used to edit flash timeline. It resembles Flash Pro (or Animate).
 
