@@ -359,8 +359,8 @@ ActionScript 3:
 import flash.utils.Dictionary;
 
 var value:Dictionary = new Dictionary(false);
-var key1:Object = { id: 1 };
-var key2:Object = { id: 2 };
+var key1:Object = { myid: 1 };
+var key2:Object = { myid: 2 };
 
 value[key1] = "First";
 value[key2] = "Second";
@@ -369,30 +369,36 @@ value[key2] = "Second";
 FFDec editor:
 ```json
 {
-    "type": "Dictionary",
-    "weakKeys": false,
-    "entries": {
+  "type": "Dictionary",
+  "weakKeys": false,
+  "entries": [
     {
-    "type": "Object",
-    "className": "",
-    "dynamic": true,
-    "sealedMembers": {
+      "key": {
+        "type": "Object",
+        "className": "",
+        "dynamic": true,
+        "sealedMembers": {
+        },
+        "dynamicMembers": {
+          "myid": 1
+        }
+      },
+      "value": "First"
     },
-    "dynamicMembers": {
-      "id": 2
+    {
+      "key": {
+        "type": "Object",
+        "className": "",
+        "dynamic": true,
+        "sealedMembers": {
+        },
+        "dynamicMembers": {
+          "myid": 2
+        }
+      },
+      "value": "Second"
     }
-  } : "Second",
-  {
-    "type": "Object",
-    "className": "",
-    "dynamic": true,
-    "sealedMembers": {
-    },
-    "dynamicMembers": {
-      "id": 1
-  }
-  } : "First"
-  }
+  ]
 }
 ```
 ## Reference
