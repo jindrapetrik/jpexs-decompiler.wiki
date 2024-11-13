@@ -9,6 +9,9 @@ routine can be literally anything.
 ## When running FFDec.exe on Windows on my machine, nothing happens after the splashscreen, why?
 That's surely a bug. Please try running the app from commandline using `ffdec.bat` file or `java -jar ffdec.jar` and then report any errors that it prints out to the [issue tracker].
 
+## Some of the images / shapes show all its surface in red color, why?
+If there is red color and shouldn't be, then it is probably caused by some missing parts. GFX files usually store all images externally and there are only external file names stored in the GFX file. Make sure you have all the necessary image files the GFX need in the GFX directory or in the paths where the GFX needs them. Also in normal SWF files there can be red color, for example when image tag gets deleted and some of the shapes still references it.
+
 ## Direct editation of ActionScript gives me an error, what can I do?
 Direct editation of AS is experimental - it might damage your SWF file. 
 You can try to report such kind of error to our [issue tracker], always attach your SWF file. Then we can take a look.
