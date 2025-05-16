@@ -304,6 +304,7 @@ View used to edit flash timeline. It resembles Flash Pro (or Animate).
 * Undo / redo feature
 
 ## Editor tools
+<img align="right" src="images/features/editortools.png" alt="Context menu" width="400" />
 * Horizontal and vertical ruler
 * Guides
   * Created by dragging from ruler area
