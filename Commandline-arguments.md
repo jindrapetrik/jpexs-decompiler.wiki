@@ -1,5 +1,5 @@
 ```
-JPEXS Free Flash Decompiler v.21.1.0
+JPEXS Free Flash Decompiler v.23.0.1
 -----------------------------------
 Usage: <executable> [PRE-OPTIONS] [COMMAND]
 
@@ -15,7 +15,7 @@ alias --help
 alias /?
     Show help options about a command.
     Show help topic about specified <command>.
-    If parameter is ommited, then main help for the app is shown.
+    If parameter is omitted, then main help for the app is shown.
     If -all parameter passed, help for all commands is printed.
 
 <infile> [<infile2> <infile3> ...]
@@ -200,8 +200,9 @@ alias /?
 -doc -type <type> [-out <outfile>] [-format <format>] [-locale <locale>]
     Generate documentation.
     -type <type> Selects documentation type
-    <type> can be currently only: as3.pcode.instructions for list 
-           of ActionScript3 AVM2 instructions
+    <type> can be: 
+           as3.pcode.instructions - AVM2 instruction list
+           as12.pcode.instructions - AVM1 action list
     -out <outfile> (optional) If specified, output is written 
                               to <outfile> instead of stdout
     -format <format> (optional, html is default) Selects output format
@@ -220,7 +221,7 @@ alias /?
                 When present, only value from subkey <key> is shown,
                 whole object value otherwise.
     -datafile <datafile> (optional): File to write the data to.
-                                     If ommited, stdout is used.
+                                     If omitted, stdout is used.
     <swffile>: SWF file to read metadata from.
 
 -setInstanceMetadata -instance <instanceName>  [-inputFormat <inputFormat>] \
@@ -239,7 +240,7 @@ alias /?
     If no -value or -infile parameter present, the value to set is taken
     from stdin.
     -outfile <outfile> (optional): Where to save resulting file.
-                                   If ommited, original SWF file is overwritten.
+                                   If omitted, original SWF file is overwritten.
     <swffile>: SWF file to search instance in
 
 -removeInstanceMetadata -instance <instanceName> [-key <key>] \
@@ -251,13 +252,13 @@ alias /?
         the AMF object is removed.
         Otherwise all metadata are removed from the instance.
     -outfile <outfile> (optional): Where to save resulting file.
-                                   If ommited, original SWF file is overwritten.
+                                   If omitted, original SWF file is overwritten.
     <swffile>: SWF file to search instance in
 
 -linkReport [-outfile <outfile>] <swffile>
     Generate linker report for the swffile.
     -outfile <outfile> (optional): Saves XML report to <outfile>. 
-                                  When ommited, the report is printed to stdout.
+                                  When omitted, the report is printed to stdout.
     <swffile>: SWF file to search instance in
 
 -swf2swc <outfile> <swffile>
@@ -296,6 +297,12 @@ alias /?
 -listconfigs
     List all available configuration keys and current values.
     These keys can be used in -config pre-option.
+
+-translator
+    Runs the Translator app for FFDec localization
+
+-soleditor
+    Runs the Sol cookie editor as standalone application
 
 Pre-options:
 -format <formats>
@@ -348,7 +355,7 @@ Pre-options:
     Values for <flaversion>: f5,mx,mx2004,f8,cs3,cs4,cs5,cs5.5,cs6,cc
     You can set multiple formats at once using comma (,)
     DO NOT PUT space between comma (,) and next value.
-    The prefix with colon (:) is neccessary.
+    The prefix with colon (:) is necessary.
 
 -cli
     Applies to: main
@@ -439,4 +446,18 @@ Pre-options:
     Applies to: -export
     Ignores SWF background color when exporting frames
     and thus make background transparent.
+
+-importAssets <importOptions>
+    Applies to: -export
+    Specifies options for importAssets tag - using external SWFs.
+    <importOptions> format: (combination of yes,ask,local)
+            yes = use external SWFs when available
+            ask = ask whether to use external SWFs
+            yes,ask = use external SWFs, ask for alternatives when not available
+            yes,local = ignores URLs - SWFs starting with http/s:// prefix
+
+-changeImport <source> <target>
+    Applies to: -export
+    Replaces <source> URL in importAssets tag with <target>
+    for purposes of export. Can be used multiple times.
 ```
