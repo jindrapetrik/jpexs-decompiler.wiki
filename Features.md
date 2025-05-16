@@ -225,17 +225,12 @@ SWF files with AS3 content without items placed on main timeline.
 * Choose whether to use Flash (`playerglobal.swc`) or AIR (`airglobal.swc`) library
 
 ## Tools
-<img align="right" src="images/features/proxy.png" alt="Builtin proxy" width="400" />
+<img align="right" src="images/features/soleditor.png" alt="Builtin proxy" width="400" />
 
 * Search text in ActionScript source or text tags (can use regular expression)
   * Option to load previous search results
 * Search by all P-code files (AS1/2 only)
 * Go to Document class (AS3)
-* [Proxy](Feature.Proxy)
-  * **REMOVED** - this feature is no longer available
-  * Configure your browser to use our proxy
-  * Proxy sniffs http communication and searches for SWF files
-  * Found SWF files can be edited in place and then served via proxy again
 * [Search memory](Feature.Search-memory)
   * Search SWFs in other processes memory
 * Deobfuscation
@@ -247,6 +242,12 @@ SWF files with AS3 content without items placed on main timeline.
   * Show ActionScript bytecode (AS3) internals
 * [SOL Cookies editor](Feature.SOL-cookies-editor)
   * Editor for Flash Shared Objects - SOL cookies
+* [Proxy](Feature.Proxy)
+  * **REMOVED** - this feature is no longer available
+  * Configure your browser to use our proxy
+  * Proxy sniffs http communication and searches for SWF files
+  * Found SWF files can be edited in place and then served via proxy again
+
 ## Settings
 
 * Automatic deobfuscation
