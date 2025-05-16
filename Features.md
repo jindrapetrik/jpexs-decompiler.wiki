@@ -293,8 +293,34 @@ View used to edit flash timeline. It resembles Flash Pro (or Animate).
 * Inspect timeline of each individual movie clip
 * Add new frames by right clicking on the desired depth.
 * Drag and drop new objects from library to stage
-* Edit instance properties (Not everything is editable yet)
+* Edit instance properties
+  * Position and size
+  * Color effect
+  * Visibility, tween/video ratio, blending, cache as bitmap
+  * Filters (Blur, Drop shadow, Glow, Bevel, Gradient Glow, Gradient Bevel, Adjust color, Convolution)
+    * Convolution filter has couple of presets defined (Sharpen, Emboss, Edge detection, ...)
+* Edit document properties (Compression, SWF version, Encrypted flag, GFX flag, Frame rate, Display rect, Background color)
+* Transform tool
 * Undo / redo feature
+
+## Editor tools
+* Horizontal and vertical ruler
+* Guides
+  * Created by dragging from ruler area
+  * Can be locked in place
+  * Customizable color
+  * Configurable snap accuracy
+* Grid
+  * Configurable spacing
+  * Customizable color
+  * Optionally show over objects
+  * Configurable snap accuracy
+* Snapping
+  * Snap to Guides
+  * Snap to Grid
+  * Snap to Objects
+  * Snap to Pixels
+  * Snap Align - Configurable stage border, object spacing, center alignment
 
 ## Other
 
