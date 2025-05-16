@@ -27,6 +27,11 @@ flatpak run com.jpexs.decompiler.flash
 - ensure you have Java 8 or later installed (Both OpenJDK and Oracle should work)
 - download **ZIP version**
 - unpack it to directory of your needs
+- make sure `ffdec.sh` has executable permissions:
+```
+cd /path/where/unzipped/
+chmod u+x ffdec.sh
+```
 - to run application, start `ffdec.sh`
 
 ## Mac OS X
