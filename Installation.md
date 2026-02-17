@@ -1,6 +1,6 @@
 # How to install
 ## Windows
-- download **EXE installer** and follow instructions
+- download **MSI installer**, double click it and follow instructions
 - you need Java 8 or later to run the app (see below)
 
 ## Windows using winget
@@ -53,7 +53,9 @@ Java 8 or later is required.
 
 # How to uninstall
 ## Windows
-- go to startmenu and from the `JPEXS Free Flash Decompiler` group, click on `Uninstall JPEXS Free Flash Decompiler` icon and follow directions.
+- go to start menu and search for `Add or remove programs`,
+in the Apps / Installed apps, search for `JPEXS Free Flash Decompiler`,
+click the three dots on the right side of it and select `Uninstall`.
 
 ## Windows using winget
 Run following command:
