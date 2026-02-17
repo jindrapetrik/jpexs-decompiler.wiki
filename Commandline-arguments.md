@@ -1,5 +1,5 @@
 ```
-JPEXS Free Flash Decompiler v.23.0.1
+JPEXS Free Flash Decompiler v.25.1.0
 -----------------------------------
 Usage: <executable> [PRE-OPTIONS] [COMMAND]
 
@@ -49,8 +49,10 @@ alias /?
 -dumpSWF <infile>
     Dump list of SWF tags to console.
 
--dumpAS2 <infile>
+-dumpAS2 [-exportNames] <infile>
     Dump list of AS1/2 scripts to console.
+    Use -exportNames option to print names in export format
+    (used in -replace command etc.)
 
 -dumpAS3 <infile>
     Dump list of AS3 scripts to console.
@@ -101,18 +103,21 @@ alias /?
     Convert FlashPaper SWF file <infile> to PDF <outfile>.
     Use -zoom parameter to specify image quality.
 
--replace <infile> <outfile> (<characterId1>|<scriptName1>) <importDataFile1> \
-         [nofill] ([<format1>][<methodBodyIndex1>]) \
-         [(<characterId2>|<scriptName2>) <importDataFile2> \
-         [nofill] ([<format2>][<methodBodyIndex2>])]...
+-replace <infile> <outfile> \
+       (<characterId1>|<scriptName1>) <importDataFile1> \
+       [nofill] [-startFrame <startFrame>] ([<format1>][<methodBodyIndex1>]) \
+       [(<characterId2>|<scriptName2>) <importDataFile2> \
+       [nofill] [-startFrame <startFrame>] ([<format2>][<methodBodyIndex2>])]...
     Replace data.
-    Replaces the data of the specified BinaryData, Image, Shape, Text,
+    Replaces the data of the specified BinaryData, Image, Shape, Text, Font,
     Sound tag or Script.
     nofill parameter can be specified only for shape replace.
+    <startFrame> parameter sets sound range start frame (for sound streams)
     <format> parameter can be specified for Image and Shape tags.
     valid formats: lossless, lossless2, jpeg2, jpeg3, jpeg4.
     <methodBodyIndexN> parameter should be specified if and only if the imported entity is an AS3 P-Code.
     Use -1 as characterId to replace main timeline SoundStreamHead.
+
 -replace <infile> <outfile> <argsfile>
     Replace data using argsfile.     
     Same as -replace command, but the rest of arguments is read as lines from
@@ -208,8 +213,7 @@ alias /?
     -format <format> (optional, html is default) Selects output format
     <format> is currently only html
     -locale <locale> (optional) Override default locale
-    <locale> is localization identifier, en for english for example
-    <format> is currently only html
+    <locale> is localization identifier, en for english for example    
 
 -getInstanceMetadata -instance <instanceName> [-outputFormat <outputFormat>] \
                      [-key <key> ] [-datafile <datafile>] <swffile>
@@ -298,6 +302,11 @@ alias /?
     List all available configuration keys and current values.
     These keys can be used in -config pre-option.
 
+-storeConfigFile [-comments] [-all] <file>
+    Stores current configuration to a file <file>.
+    With -comments argument it adds titles and descriptions.
+    With -all argument it exports all configs, not even modified.
+
 -translator
     Runs the Translator app for FFDec localization
 
@@ -317,30 +326,47 @@ Pre-options:
         shape:png - PNG format for Shapes
         shape:canvas - HTML5 Canvas format for Shapes
         shape:bmp - BMP format for Shapes
+        shape:webp - WEBP format for Shapes
         morphshape:svg - SVG format for MorphShapes
         morphshape:canvas - HTML5 Canvas  format for MorphShapes
+        morphshape:png_start_end - PNG start-end format for MorphShapes
+        morphshape:bmp_start_end - BMP start-end format for MorphShapes
+        morphshape:webp_start_end - WEBP start-end format for MorphShapes
+        morphshape:png_frames - PNG frames format for MorphShapes
+        morphshape:bmp_frames - BMP frames format for MorphShapes
+        morphshape:webp_frames - WEBP frames format for MorphShapes
+        morphshape:webp - WEBP format for MorphShapes
+        morphshape:apng - APNG format for MorphShapes
         frame:png - PNG format for Frames
+        frame:apng - APNG format for Frames
         frame:gif - GIF format for Frames
         frame:avi - AVI format for Frames
         frame:svg - SVG format for Frames
         frame:canvas - HTML5 Canvas format for Frames
         frame:pdf - PDF format for Frames
         frame:bmp - BMP format for Frames
+        frame:webp - WEBP format for Frames
+        frame:webp_animated - WEBP animated format for Frames
         sprite:png - PNG format for Sprites
+        sprite:apng - APNG format for Sprites
         sprite:gif - GIF format for Sprites
         sprite:avi - AVI format for Sprites
         sprite:svg - SVG format for Sprites
         sprite:canvas - HTML5 Canvas format for Sprites
         sprite:pdf - PDF format for Sprites
         sprite:bmp - BMP format for Sprites
+        sprite:webp - WEBP format for Sprites
+        sprite:webp_animated - WEBP animated format for Sprites
         button:png - PNG format for Buttons
         button:svg - SVG format for Buttons
         button:bmp - BMP format for Buttons
+        button:webp - WEBP format for Buttons
         image:png_gif_jpeg - PNG/GIF/JPEG format for Images
         image:png - PNG format for Images
         image:jpeg - JPEG format for Images
         image:bmp - BMP format for Images
         image:png_gif_jpeg_alpha - PNG/GIF/JPEG+ALPHA format for Images
+        image:webp - WEBP format for Images
         text:plain - Plain text format for Texts
         text:formatted - Formatted text format for Texts
         text:svg - SVG format for Texts
@@ -364,15 +390,30 @@ Pre-options:
 -select <ranges>
     Applies to: -export
     Select frames/pages for export.
+    Comma separated ranges in format <min>-<max> (<max> is optional) or <num>.
+    If it has prefix "<characterId>:" then all following ranges apply
+    to the character with specific id.
+    Use "all" as characterId to apply for every character. 
+    Use "0" (default) as characterId to apply for main timeline.
     Example <ranges> formats:
-                      1-5
-                      2,3
-                      2-5,7,9-
-    DO NOT PUT space between comma (,) and next ramge.
+                1-5              ... exports frames 1,2,3,4,5
+                2,3              ... exports frames 2 and 3
+                2-5,7,9-         ... exports frames 2,3,4,5,7,9 and all after
+                57:5-10,12,62:5  ... exports frames 5,6,7,8,9,10,12 
+                                     of character 57 and frame 5 of character 62
+                all:12-29        ... exports frames 12 to 29 of all characters
+                12:3,4,0:1-12    ... exports frames 3 and 4 of character 12
+                                     and first 12 frames of main timeline
+    DO NOT PUT space between comma (,) and next range.
 
--selectid <ranges>
+-selectid <charRanges>
+    Applies to: -export
     Select characters for export by character id.
-    <ranges> format is same as in -select
+    Comma separated ranges in format <min>-<max> (<max> is optional) or <characterId>.
+    Example <charRanges> formats:
+                1-5          ... exports characters 1,2,3,4,5
+                2,3          ... exports characters 2 and 3
+                2-5,7,9-     ... exports characters 2,3,4,5,7,9 and all ids after
 
 -selectclass <classnames>
     Applies to: -export
@@ -383,6 +424,11 @@ Pre-options:
         com.++,net.company.MyClass  (all classes in package "com" and all 
                                     subpackages, class net.company.MyClass)
         DO NOT PUT space between comma (,) and next class.
+
+-sublength <length>
+    Applies to: -export
+    Export subsprite animation of length <length>.
+    <length> is measured in number of subframes. Must be >= 1.
 
 -exportembed
     Applies to: -export
@@ -396,6 +442,11 @@ Pre-options:
     If no other parameters passed, configuration is saved.
     Otherwise it is used only once.
     DO NOT PUT space between comma (,) and next value.
+
+-configFile <file>
+    Applies to: *
+    Use configuration from a file <file>. TOML file format is expected.
+    When it has .bin extension, legacy storage is used.
 
 -onerror (abort|retry <N>|ignore)
     Applies to: -export, -importScript
@@ -460,4 +511,12 @@ Pre-options:
     Applies to: -export
     Replaces <source> URL in importAssets tag with <target>
     for purposes of export. Can be used multiple times.
+
+-morphDuration <duration>
+    Applies to: -export
+    Specifies duration in seconds (float value) for morphshape exporting.
+
+-morphNumFrames <numberOfFrames>
+    Applies to: -export
+    Specifies number of frames for morphshape exporting.
 ```
