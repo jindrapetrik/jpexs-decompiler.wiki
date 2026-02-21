@@ -60,8 +60,8 @@
 * Whole SWF preview
 * Hexadecimal dump view of all tags / SWF nodes
   * color hilighting
-  * textsearch
-  * Jump to resources view
+  * text search
+  * jump to resources view
 * Create Snapshot of displayed object to clipboard
 * Easy Folder view with tag previews
 * Basic tag info panel
