@@ -152,12 +152,14 @@ SWF files with AS3 content without items placed on main timeline.
 * Display call stack
 * Special P-code debugging - step P-code lines
 * Show call stack and use double click to switch stack frames
+* Dialog with list of breakpoints and their status
+* Debug session switching (when multiple clients are connected)
 * Both AS1/2 and AS3 support
 * Two modes:
   * a) Debugging via standalone debug flash player via Debug button
   * b) Debugging via listening - debug in any remote player, like in web browser
 * Works on SWFs without debugging enabled too
-  * debug info is injected either automatically (for Debug button - mode a))
+  * debug info is injected either automatically (for Debug button mode)
     or via context menu "Prepare for debugging"
 
 ## Editing SWF objects
