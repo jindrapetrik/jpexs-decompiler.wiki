@@ -14,7 +14,7 @@
 * Changing background color of previewed items
 * Easy access to application configuration via Settings tab
 * Optional classic UI without Ribbon
-* Multilanguage support: English, Czech, Chinese, Dutch, French, German, Hungarian, Italian, Polish, Portugese-Portugal, Portugese-Brasil, Russian, Spanish, Swedish, Ukrainian
+* Multilanguage support - see [supported languages](Supported-languages)
 
 ## Opening files
 <img align="right" src="images/features/open.png" alt="Open/Save tab screenshot"/>
