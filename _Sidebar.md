@@ -2,7 +2,8 @@
 * [Overview](Home)
 * [Requirements](Requirements)
 * [How to install](Installation)
-* [Features](Features)
+* Features
+  * [List of all features](Features)
   * [Supported languages](Supported-languages)
   * [Proxy Tool](Feature.Proxy)
   * [Search memory Tool](Feature.Search-memory)
