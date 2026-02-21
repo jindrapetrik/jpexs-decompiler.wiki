@@ -68,7 +68,7 @@
 * Special folder for Unknown and Errored tags
 
 ## Exporting SWF objects
-<img align="right" src="images/features/export.png" alt="Export dialog" width="250" />
+<img align="right" src="images/features/export2.png" alt="Export dialog" width="250" />
 
 * Whole SWF
   * FLA, XFL, and internal XML format
@@ -286,7 +286,7 @@ SWF files with AS3 content without items placed on main timeline.
 * Change language
 * Advanced configuration for experts
 
-<img src="images/features/settings.png" alt="Settings panel"/>
+<img src="images/features/settings2.png" alt="Settings panel"/>
 
 ## Tag list view
 <img align="right" src="images/features/taglist.png" alt="Tag list view" width="250" />
