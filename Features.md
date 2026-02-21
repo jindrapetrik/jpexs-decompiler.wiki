@@ -65,6 +65,7 @@
 * Create Snapshot of displayed object to clipboard
 * Easy Folder view with tag previews
 * Basic tag info panel
+* Special folder for Unknown and Errored tags
 
 ## Exporting SWF objects
 <img align="right" src="images/features/export.png" alt="Export dialog" width="250" />
@@ -74,16 +75,18 @@
 * **Shapes** (`DefineShape1-4` tags)
   * SVG (limited), PNG, HTML 5 Canvas, BMP, SWF
 * **MorphShapes** (`DefineMorphShape1-2` tags)
-  * SVG (limited), HTML 5 Canvas, SWF
-  * start+end: SVG (limited), PNG, BMP
+  * SVG (limited), HTML 5 Canvas, SWF, GIF, AVI, animated WEBP, APNG
+    * Select duration of animation
+  * Frames: SVG (limited), PNG, BMP, WEBP
+    * Select number of frames (or just start+end)
 * **Sprites** (`DefineSprite` tag)
-  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF, SWF
+  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF, SWF, WEBP, animated WEBP, APNG
 * **Buttons** (`DefinButton1-2` tags)
-  * PNG, BMP, SVG, SWF
+  * PNG, BMP, SVG, SWF, WEBP
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
   * Plain text, FFDec formatted text, SVG
 * **Images** (`DefineBits`, `JPEGTables`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2` tags)
-  * JPEG, PNG, BMP
+  * JPEG, PNG, BMP, WEBP
 * **Fonts** (`DefineFont1-3`, `DefineCompactedFont` tags)
   * TrueType (TTF), Web font (WOFF)
 * **CFF Fonts** (`DefineFont4` tag)
@@ -99,7 +102,8 @@
   * Export to ABC file
   * Export assets assigned to classes with use of `[Embed]` tag
 * **Frames**
-  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF
+  * PNGs, BMPs, GIF, AVI, SVG(limited), HTML 5 Canvas, PDF, WEBPs, animated WEBP, APNG
+  * Exporting subsprite animation - select how much frames to export
 * **SymbolClass/ExportAssets**
   * CSV
 * Option to select export Zoom level
@@ -148,9 +152,12 @@ SWF files with AS3 content without items placed on main timeline.
 * Special P-code debugging - step P-code lines
 * Show call stack and use double click to switch stack frames
 * Both AS1/2 and AS3 support
+* Two modes:
+  * a) Debugging via standalone debug flash player via Debug button
+  * b) Debugging via listening - debug in any remote player, like in web browser
 * Works on SWFs without debugging enabled too
-  * debug info is injected automatically
-* Uses flash debug projector
+  * debug info is injected either automatically (for Debug button - mode a))
+    or via context menu "Prepare for debugging"
 
 ## Editing SWF objects
 <img align="right" src="images/features/edit.png" alt="Editing text"/>
@@ -158,7 +165,7 @@ SWF files with AS3 content without items placed on main timeline.
 * Import whole SWF
   * import from internal XML format
 * **Shapes** (`DefineShape1-4` tags)
-  * replacing with image
+  * replacing with image (JPG, PNG, GIF, BMP, WEBP)
   * import SVG file
   * editing shape points
   * transforming
@@ -176,6 +183,7 @@ SWF files with AS3 content without items placed on main timeline.
   * Editing texts and parameters (+align,move left/right buttons, optional autosave editor mode)
 * **Images** (`DefineBits`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2`, `DefineExternalImage1-2`, `DefineSubImage` tags)
   * replacing (Note: `DefineBits` is replaced with `DefineBitsJPEG2`)
+  * replacing with JPG, PNG, GIF, BMP or WEBP
 * **Fonts** (`DefineFont1-3`, `DefineCompactedFont`, `DefineFontInfo1-2`)
   * adding new characters, replace existing characters, changing bold/italic/ascent/descent/leading/name attributes
   * selecting import Font Face
@@ -212,8 +220,10 @@ SWF files with AS3 content without items placed on main timeline.
   * popup documentation for each instruction and code part (AS3 only)
   * now with editing metadata
 * AS3: Find multiname declaration with Ctrl+click (Local register, types, etc. too)
+  * Navigates through different classes or up to definition in playerglobal/airglobal file
 * AS3: Find multiname usages (Ctrl+U)
 * AS1/2: Ctrl+click - Go to declaration of variables, registers
+* AS1/2/3: Basic code completion after typing dot
 * Easy editing obfuscated names with paragraph syntax (`§ while§`, `§in+v-%§`)
 * Easy editing colliding names with hash syntax (`item#1`)
 * Special instructions to handle unstructured code (`§§pop()`, `§§push(x)`)
@@ -223,6 +233,8 @@ SWF files with AS3 content without items placed on main timeline.
 * Adding new AS3 trait
 * Remove AS3 trait
 * Choose whether to use Flash (`playerglobal.swc`) or AIR (`airglobal.swc`) library
+* Highlights variable occurrences over whole file (and on scroll bar)
+* Highlights errors as you type
 
 ## Tools
 <img align="right" src="images/features/soleditor.png" alt="Builtin proxy" width="400" />
@@ -340,3 +352,7 @@ View used to edit flash timeline. It resembles Flash Pro (or Animate).
 * [Commandline arguments](Commandline-arguments) support
 * Enable/disable subsprite animation
 * Hilighting shape records and edge info display
+* Macromedia Generator (.swt) files support
+* Font normalization
+* Configuration stored in TOML format
+* Show item in Flash player context menu
