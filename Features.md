@@ -107,6 +107,7 @@
 * **SymbolClass/ExportAssets**
   * CSV
 * Option to select export Zoom level
+* Option to ignore background color on export (make it transparent)
 
 ## Exporting to FLA format
 <img align="right" src="images/features/exportfla.png" alt="Export menu"/>
