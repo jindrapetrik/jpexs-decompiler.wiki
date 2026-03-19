@@ -42,7 +42,7 @@ I also do not want to have two separate issue tracking systems - with two issue 
 There is some info in the [README.md](https://github.com/jindrapetrik/jpexs-decompiler/tree/master/libsrc/ffdec_lib#readme) file.
 
 ## ActionScript view gives me StackOverFlowError, even if I increase limits in settings, what can I do?
-This can be caused by obfuscation. You can try enabling `Automatic deobfuscation` in settings. If it does not help then see following:
+This can be caused by obfuscation. You can try enabling `Deobfuscate code` in settings. If it does not help then see following:
 Some large scripts require larger nesting than java supports in its default settings.
 These default settings can be overriden.
 In FFDec, you can enable larger stack size by modifying file `ffdec.bat` (Windows) or `ffdec.sh` (Linux) and then starting the decompiler with these files. (Instead of for example `ffdec.exe` on Windows)
