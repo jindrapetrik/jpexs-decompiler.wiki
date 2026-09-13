@@ -10,6 +10,7 @@
 - `Ctrl + Shift + V` - Paste after from the tag clipboard
 - `Ctrl + G` - Go to character id
 - `Alt + up/down` (On SWF node) - move SWF up, down
+- `Alt + A` - Set AS linkage
 
 # Tag list
 - `Alt + up/down` - move tag up, down
