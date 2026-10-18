@@ -18,8 +18,15 @@
 # Hex dump
 - `Ctrl + G` - Go to address
 
-# Flash item preview
+# Player window in general
+- `Ctrl + mouse wheel up/down` - Zoom in/out in place of cursor
+
+# PlaceObject / Frame preview
 - `Alt + click to character on stage` - Navigate to characters PlaceObject
+
+# Shape/Morphshape preview
+- `Alt + click` - Navigate to fill style under cursor
+- `Ctrl + click` - Navigate to line style under cursor
 
 # Shape/Morphshape point editor
 - `Ctrl + line click` - Add point to the line (split line)
