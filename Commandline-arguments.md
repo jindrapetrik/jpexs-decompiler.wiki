@@ -1,5 +1,5 @@
 ```
-JPEXS Free Flash Decompiler v.26.0.0
+JPEXS Free Flash Decompiler v.26.4.0
 -----------------------------------
 Usage: <executable> [PRE-OPTIONS] [COMMAND]
 
@@ -75,9 +75,37 @@ alias /?
     Decrypt HARMAN Air encrypted file.
     Decrypt HARMAN Air encrypted file <infile> and saves it to <outfile>.
 
--swf2xml <infile> <outfile>
+-swf2iggy <infile> <outfile> [(32_legacy|32|64)]
+    Convert SWF to a new Iggy file.
+    Convert the <infile> SWF to <outfile>.
+    The optional layout is 32_legacy, 32, or 64 (default).
+    The 32_legacy layout requires 24 FPS and does not support
+    AS3, SymbolClass, or library imports.
+    Unsupported tags are skipped with a warning, including inside sprites.
+    Unsupported visible and opaqueBackground attributes are omitted with
+    warnings; their PlaceObject tags and supported attributes are retained.
+    References to skipped definitions are omitted with warnings as well.
+    Invalid data and unsupported movie properties still cause an error.
+
+-iggy2swf <infile> <outfile>
+    Convert Iggy to SWF.
+    Convert the <infile> Iggy to <outfile> SWF; the layout is detected.
+    External textures remain IggyExternalImage references in the SWF.
+    Use -swfProfile iggy when reading that SWF with FFDec CLI.
+
+-swf2xml [-external <formats>] <infile> <outfile>
     Convert SWF to XML.
     Convert the <infile> SWF to <outfile> XML file.
+    -external parameter sets which items will be available externally
+    Values for <formats>: Use comma separated list of following:
+        as12script:as
+        as12script (same as "as12script:as")
+        image:png_gif_jpeg
+        image:png_gif_jpeg_alpha
+        image (same as "image:png_gif_jpeg_alpha")
+        definesound:mp3_wav_flv
+        definesound (same as "definesound:mp3_wav_flv")
+        all (same as "as12script,image,definesound")
 
 -xml2swf <infile> <outfile>
     Convert XML to SWF.
@@ -302,6 +330,10 @@ alias /?
     List all available configuration keys and current values.
     These keys can be used in -config pre-option.
 
+-listSwfProfiles
+    List all available SWF profile identifiers and display names.
+    These identifiers can be used in -swfProfile pre-option.
+
 -storeConfigFile [-comments] [-all] <file>
     Stores current configuration to a file <file>.
     With -comments argument it adds titles and descriptions.
@@ -327,6 +359,7 @@ Pre-options:
         shape:canvas - HTML5 Canvas format for Shapes
         shape:bmp - BMP format for Shapes
         shape:webp - WEBP format for Shapes
+        shape:as3 - AS3 format for Shapes
         morphshape:svg - SVG format for MorphShapes
         morphshape:canvas - HTML5 Canvas  format for MorphShapes
         morphshape:png_start_end - PNG start-end format for MorphShapes
@@ -379,7 +412,8 @@ Pre-options:
         font:woff - WOFF format for Fonts
         font4:cff - CFF format for DefineFont4
         fla:<flaversion> or xfl:<flaversion> - Specify FLA format version
-    Values for <flaversion>: f5,mx,mx2004,f8,cs3,cs4,cs5,cs5.5,cs6,cc
+    Values for <flaversion>:
+        f1,f2,f3,f4,f5,mx,mx2004,f8,cs3,cs4,cs5,cs5.5,cs6,cc
     You can set multiple formats at once using comma (,)
     DO NOT PUT space between comma (,) and next value.
     The prefix with colon (:) is necessary.
@@ -450,7 +484,7 @@ Pre-options:
     When it has .bin extension, legacy storage is used.
 
 -onerror (abort|retry <N>|ignore)
-    Applies to: -export, -importScript
+    Applies to: -export, -importScript, -swf2xml
     Error handling mode.
     "abort" stops the exporting
     "retry" tries the exporting N times
@@ -486,13 +520,15 @@ Pre-options:
     Set desired character set for reading/writing SWF files with
     SWF version <= 5.
 
+-swfProfile <profileId>
+    Applies to: *
+    Use an SWF profile when reading SWF files.
+    Use "standard" for standard SWF tag interpretation.
+    Use -listSwfProfiles to list available profile identifiers.
+
 -air
     Applies to: -replace, -importScript
     Use AIR ("airglobal.swc") for AS3 compilation instead of "playerglobal.swc".
-
--resamplewav
-    Applies to: -export
-    Enables resampling exported WAV sound files to 44kHz.
 
 -ignorebackground
     Applies to: -export
