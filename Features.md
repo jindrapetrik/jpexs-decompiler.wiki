@@ -22,7 +22,7 @@
 * Support for SWF files uncompressed and both Zlib and LZMA compressed
 * Both AS1/2 and AS3 files supported
 * GFx ScaleForm files support (*.GFX)
-* Iggy files support (64 bit only)
+* Iggy files support (*.iggy)
 * SWC libraries reading support
 * Opening SWFs in ZIP compressed archives
 * Opening files via Drag and Drop, file context menu or standard association
@@ -47,15 +47,18 @@
   * Show individual `BUTTONRECORD` items
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
 * **Images** (`DefineBits`, `JPEGTables`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2`, `DefineExternalImage1-2`, `DefineSubImage` tags)
+  * JPEG, lossless, PNG, GIF, JPEG-XR, DDS
 * **Fonts** (`DefineFont1-3`, `DefineCompactedFont`, `DefineFontInfo1-2`, `DefineFontName` tags)
   * Name, Characters preview, ascent, descent, leading, bold/italic flags
 * **Video** (`DefineVideoStream`, `VideoFrame` tags)
 * **Sound** (`DefineSound`, `SoundStreamHead1-2`, `SoundStreamBlock` tags)
   * Show basic codec info
+  * Display sound wave form
 * **BinaryData** (`DefineBinaryData` tag)
 * **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
   * ActionScript source, P-code, Hex, Constant pool, Control Flow Graph, Display file offset (AS2)
 * **Frames** (`ShowFrame`, `PlaceObject1-4` tags, `RemoveObject1-2`)
+  * Depth state panel
 * **Scenes** (`DefineSceneAndFrameLabelDataTag` tag)
 * Whole SWF preview
 * Hexadecimal dump view of all tags / SWF nodes
@@ -66,14 +69,20 @@
 * Easy Folder view with tag previews
 * Basic tag info panel
 * Special folder for Unknown and Errored tags
+* Highlighting selected fillstyle or linestyle for shapes/morphshapes
 
 ## Exporting SWF objects
 <img align="right" src="images/features/export2.png" alt="Export dialog" width="250" />
 
 * Whole SWF
-  * FLA, XFL, and internal XML format
+  * FLA, XFL
+  * Internal XML format
+    * Optionally external AS1/2, images, DefineSound
+  * Java code
+  * SWC library
+  * XAML
 * **Shapes** (`DefineShape1-4` tags)
-  * SVG (limited), PNG, HTML 5 Canvas, BMP, SWF
+  * SVG (limited), PNG, HTML 5 Canvas, BMP, SWF, AS3 graphic commands
 * **MorphShapes** (`DefineMorphShape1-2` tags)
   * SVG (limited), HTML 5 Canvas, SWF, GIF, AVI, animated WEBP, APNG
     * Select duration of animation
@@ -113,7 +122,7 @@
 <img align="right" src="images/features/exportfla.png" alt="Export menu"/>
 
 Flash CS 5, CS 5.5, CS 6 and CC FLA document format (compressed or uncompressed XFL).
-Also Flash CS 4, CS 3, Flash 8, MX 2004, MX, Flash 5 document formats (binary).
+Also Flash CS 4, CS 3, Flash 8, MX 2004, MX, Flash 5 downto 2 and FutureSplash Animator document formats (binary).
 * **Shapes** (`DefineShape1-4` tags)
 * **MorphShapes** (`DefineMorphShape1-2` tags)
   * shape tweens
@@ -172,18 +181,22 @@ SWF files with AS3 content without items placed on main timeline.
   * import SVG file
   * editing shape points
   * transforming
+  * changing gradient/bitmap placement using handles
 * **MorphShapes** (`DefineMorphShape1-2` tags)
   * importing start/end SVG file
   * replacing with previously exported animated SVG file
   * editing shape points
   * transforming
+  * changing gradient/bitmap placement using handles
 * **Sprites** (`DefineSprite` tag)
-  * importing GIF file
+  * replacing with image (JPG, PNG, GIF, BMP, WEBP or animated GIF, APNG, WEBP)
   * transforming
 * **Buttons** (`DefineButton1-2` tags)
   * transforming
 * **Texts** (`DefineText1-2`, `DefineEditText` tags, No TLF support)
   * Editing texts and parameters (+align,move left/right buttons, optional autosave editor mode)
+  * Convert text tag type
+  * Convert to shape
 * **Images** (`DefineBits`, `DefineBitsJPEG2-4`, `DefineBitsLossless1-2`, `DefineExternalImage1-2`, `DefineSubImage` tags)
   * replacing (Note: `DefineBits` is replaced with `DefineBitsJPEG2`)
   * replacing with JPG, PNG, GIF, BMP or WEBP
@@ -202,6 +215,7 @@ SWF files with AS3 content without items placed on main timeline.
 * **Other tags**
   * editing parameters via tree editor
 * Adding new tags and frames
+* Adding multiple tags of the same type
 * Create tags from files
 * Editing instance metadata (AMF3) in `PlaceObject4` tag
 * SWF header
@@ -209,6 +223,7 @@ SWF files with AS3 content without items placed on main timeline.
   * Changing compression type
   * Changing framecount (does not apply to real number of `ShowFrame` tags)
 * Bulk import texts, scripts, images, shapes, movies, sounds
+* Auto preview when editing shapes, morphshapes or placeObjects
 
 ## Editing ActionScript
 <img align="right" src="images/features/editas.png" alt="Editing ActionScript" width="400" />
@@ -359,3 +374,10 @@ View used to edit flash timeline. It resembles Flash Pro (or Animate).
 * Font normalization
 * Configuration stored in TOML format
 * Show item in Flash player context menu
+* Create tween between PlaceObject tags on same depth
+  * Set easing (range -100 to 100 or via bezier curve)
+* Custom SWF profiles
+  * Special handling of certain SWF kinds (tags, actions, ...)
+  * Set profile for the SWF
+  * Autodetect needed profile on SWF open
+  
