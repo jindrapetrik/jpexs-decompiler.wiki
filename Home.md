@@ -21,5 +21,5 @@ Opensource flash SWF decompiler and editor. Extract resources, convert SWF to FL
 * Multilanguage support (see [language list](Supported-languages))
 * Can decompile some kinds of obfuscated code too.
 * Open SWF files hidden in loaders (AS3,Windows)
-* GFX Scaleform and Iggy 64 files support
+* GFX Scaleform and Iggy files support
 * see [List of all features](Features)
