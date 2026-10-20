@@ -136,7 +136,7 @@ Also Flash CS 4, CS 3, Flash 8, MX 2004, MX, Flash 5 downto 2 and FutureSplash A
 * **Scripts** (`DoABC`, `DoABC2`, `DoInitAction`, `DoAction`, `DefineButton`, `SymbolClass`, `ExportAssets` tags, `BUTTONCONDACTION`, `CLIPACTIONRECORD`)
 * **BinaryData** (`DefineBinaryData` tag)
 * **Frames** (`ShowFrame`, `PlaceObject1-3` tags, `PlaceObject4` including AMF3 instance metadata, `RemoveObject1-2`)
-  * no tween detection
+  * Simple tween detection
   * Detecting scripts on AS3 timeline
 * **Background color** (`SetBackgroundColor` tag)
 * **Scenes** (`DefineSceneAndFrameLabelDataTag` tag)
